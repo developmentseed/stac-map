@@ -1,4 +1,5 @@
 import type { StacAssets } from "@/types/stac";
+import { getAssetViewers, type AssetViewerLink } from "@/utils/asset-actions";
 import { getBandCount } from "@/utils/stac";
 import {
   Badge,
@@ -8,9 +9,16 @@ import {
   Clipboard,
   HStack,
   IconButton,
+  Menu,
+  Portal,
   Stack,
 } from "@chakra-ui/react";
-import { LuDownload, LuFileArchive } from "react-icons/lu";
+import {
+  LuChevronDown,
+  LuDownload,
+  LuExternalLink,
+  LuFileArchive,
+} from "react-icons/lu";
 import type { StacAsset } from "stac-ts";
 import Section from "./ui/section";
 
@@ -59,10 +67,19 @@ function AssetCard({
         </Card.Description>
         <Card.Footer>
           <HStack wrap={"wrap"} gap={2}>
-            <HrefButtons label={scheme ?? "href"} href={asset.href} />
+            <HrefButtons
+              label={scheme ?? "href"}
+              href={asset.href}
+              type={asset.type}
+            />
             {alternate &&
               Object.entries(alternate).map(([altKey, alt]) => (
-                <HrefButtons key={altKey} label={altKey} href={alt.href} />
+                <HrefButtons
+                  key={altKey}
+                  label={altKey}
+                  href={alt.href}
+                  type={asset.type}
+                />
               ))}
           </HStack>
         </Card.Footer>
@@ -71,8 +88,17 @@ function AssetCard({
   );
 }
 
-function HrefButtons({ label, href }: { label: string; href: string }) {
+function HrefButtons({
+  label,
+  href,
+  type,
+}: {
+  label: string;
+  href: string;
+  type?: string;
+}) {
   const isHttp = /^https?:/i.test(href);
+  const viewers = isHttp ? getAssetViewers({ href, type }) : [];
   return (
     <ButtonGroup size={"2xs"} variant={"surface"} attached>
       <Clipboard.Root value={href}>
@@ -90,6 +116,58 @@ function HrefButtons({ label, href }: { label: string; href: string }) {
           </a>
         </IconButton>
       )}
+      {viewers.length === 1 && <ViewerButton viewer={viewers[0]} />}
+      {viewers.length > 1 && <ViewersMenu label={label} viewers={viewers} />}
     </ButtonGroup>
+  );
+}
+
+/** A single external viewer, opened directly. */
+function ViewerButton({ viewer }: { viewer: AssetViewerLink }) {
+  return (
+    <Button asChild title={`Open in ${viewer.name}`}>
+      <a href={viewer.href} target={"_blank"} rel={"noopener noreferrer"}>
+        <LuExternalLink />
+        {viewer.name}
+      </a>
+    </Button>
+  );
+}
+
+/** Several external viewers match: list them in a menu. */
+function ViewersMenu({
+  label,
+  viewers,
+}: {
+  label: string;
+  viewers: AssetViewerLink[];
+}) {
+  return (
+    <Menu.Root>
+      <Menu.Trigger asChild>
+        <Button aria-label={`Open ${label} in an external viewer`}>
+          <LuExternalLink />
+          Open in
+          <LuChevronDown />
+        </Button>
+      </Menu.Trigger>
+      <Portal>
+        <Menu.Positioner>
+          <Menu.Content>
+            {viewers.map((viewer) => (
+              <Menu.Item key={viewer.id} value={viewer.id} asChild>
+                <a
+                  href={viewer.href}
+                  target={"_blank"}
+                  rel={"noopener noreferrer"}
+                >
+                  {viewer.name}
+                </a>
+              </Menu.Item>
+            ))}
+          </Menu.Content>
+        </Menu.Positioner>
+      </Portal>
+    </Menu.Root>
   );
 }
