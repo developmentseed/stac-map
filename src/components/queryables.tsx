@@ -1,5 +1,5 @@
 import { useQueryables } from "@/hooks/stac";
-import type { QueryableFilter } from "@/utils/cql2";
+import type { FilterSupport, QueryableFilter } from "@/utils/cql2";
 import type { QueryableProperty } from "@/utils/stac";
 import {
   Field,
@@ -7,6 +7,7 @@ import {
   Input,
   NativeSelect,
   SkeletonText,
+  Text,
 } from "@chakra-ui/react";
 import { useMemo } from "react";
 
@@ -14,14 +15,22 @@ const SKIPPED_PROPERTIES = new Set(["id", "datetime", "geometry"]);
 
 export default function Queryables({
   href,
+  filterSupport,
   value,
   onChange,
 }: {
   href: string | undefined;
+  /**
+   * How the API accepts property filters. A `/queryables` endpoint alone is
+   * not proof of filter support, so the fields show only for `filter` or
+   * `query`.
+   */
+  filterSupport: FilterSupport;
   value: Record<string, QueryableFilter>;
   onChange: (value: Record<string, QueryableFilter>) => void;
 }) {
-  const result = useQueryables(href);
+  const isSupported = filterSupport !== "none";
+  const result = useQueryables(isSupported ? href : undefined);
 
   const properties = useMemo(() => {
     return Object.entries(result.data?.properties ?? {}).filter(
@@ -31,6 +40,13 @@ export default function Queryables({
   }, [result.data]);
 
   if (!href) return null;
+  if (!isSupported)
+    return (
+      <Text fontSize={"sm"} color={"fg.muted"}>
+        This API does not declare filter or query support for item search, so
+        queryables are not available.
+      </Text>
+    );
   if (result.isLoading) return <SkeletonText h={3} />;
   if (result.error || properties.length === 0) return null;
 
