@@ -1,7 +1,13 @@
 import { useCql2Wasm } from "@/hooks/stac";
 import { type BBox2D, useStore } from "@/store";
 import type { StacItemCollection } from "@/types/stac";
-import { buildCql2Json, type QueryableFilter } from "@/utils/cql2";
+import {
+  buildCql2Json,
+  buildQueryJson,
+  type FilterSupport,
+  getFilterSupport,
+  type QueryableFilter,
+} from "@/utils/cql2";
 import {
   datetimeInputToMs,
   msToDatetimeInputValue,
@@ -42,9 +48,12 @@ import Visualization from "./visualization";
 export default function Search({
   link,
   collection,
+  conformsTo,
 }: {
   link: StacLink;
   collection: StacCollection;
+  /** The `conformsTo` list of the catalog landing page. */
+  conformsTo?: readonly string[];
 }) {
   const searchKey = getSearchKey(link.href, collection.id);
   const setSearchParams = useStore((store) => store.setSearchParams);
@@ -121,7 +130,18 @@ export default function Search({
     () => getQueryablesHref(collection),
     [collection]
   );
-  const cql2Wasm = useCql2Wasm({ enabled: !!queryablesHref });
+  const filterSupport = useMemo(
+    () => getFilterSupport(conformsTo),
+    [conformsTo]
+  );
+  const cql2Json = useMemo(
+    () => (filterSupport === "filter" ? buildCql2Json(queryables) : undefined),
+    [filterSupport, queryables]
+  );
+  // cql2-wasm loads lazily. Do not search until it is ready, otherwise the
+  // first search runs without the filter.
+  const cql2Wasm = useCql2Wasm({ enabled: !!cql2Json });
+  const isWaitingForCql2 = !!cql2Json && !cql2Wasm.data;
 
   const href = useMemo(() => {
     const url = new URL(link.href);
@@ -130,13 +150,15 @@ export default function Search({
     if (datetimeRange) url.searchParams.set("datetime", datetimeRange);
     if (limit) url.searchParams.set("limit", limit);
     if (bbox) url.searchParams.set("bbox", bbox.join(","));
-    const cql2Json = buildCql2Json(queryables);
     if (cql2Json && cql2Wasm.data) {
       const filterText = cql2Wasm.data
         .parseJson(JSON.stringify(cql2Json))
         .to_text();
       url.searchParams.set("filter-lang", "cql2-text");
       url.searchParams.set("filter", filterText);
+    } else if (filterSupport === "query") {
+      const query = buildQueryJson(queryables);
+      if (query) url.searchParams.set("query", JSON.stringify(query));
     }
     return url.toString();
   }, [
@@ -147,6 +169,8 @@ export default function Search({
     limit,
     bbox,
     queryables,
+    filterSupport,
+    cql2Json,
     cql2Wasm.data,
   ]);
 
@@ -156,6 +180,7 @@ export default function Search({
     initialPageParam: href,
     getNextPageParam: (lastPage: StacItemCollection) =>
       getLinkHref(lastPage, "next"),
+    enabled: !isWaitingForCql2,
   });
 
   useEffect(() => {
@@ -175,7 +200,9 @@ export default function Search({
 
   const body = items ? (
     <Items items={items} />
-  ) : result.isLoading ? (
+  ) : cql2Wasm.error ? (
+    <ErrorAlert title="Could not load the CQL2 parser" error={cql2Wasm.error} />
+  ) : result.isLoading || isWaitingForCql2 ? (
     <SkeletonText h={3} />
   ) : result.error ? (
     <ErrorAlert title="Search error" error={result.error} />
@@ -259,6 +286,7 @@ export default function Search({
           limit={limit}
           setLimit={setLimit}
           queryablesHref={queryablesHref}
+          filterSupport={filterSupport}
           queryables={queryables}
           setQueryables={setQueryables}
         />
@@ -283,12 +311,14 @@ function AdvancedSettings({
   limit,
   setLimit,
   queryablesHref,
+  filterSupport,
   queryables,
   setQueryables,
 }: {
   limit: string;
   setLimit: (value: string) => void;
   queryablesHref: string | undefined;
+  filterSupport: FilterSupport;
   queryables: Record<string, QueryableFilter>;
   setQueryables: (value: Record<string, QueryableFilter>) => void;
 }) {
@@ -347,6 +377,7 @@ function AdvancedSettings({
                 </Fieldset.Root>
                 <Queryables
                   href={queryablesHref}
+                  filterSupport={filterSupport}
                   value={draftQueryables}
                   onChange={setDraftQueryables}
                 />
