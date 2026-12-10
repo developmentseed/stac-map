@@ -1,4 +1,8 @@
 import {
+  AssetViewerLayoutProvider,
+  type AssetViewerLayout,
+} from "@/contexts/asset-viewers";
+import {
   Box,
   ChakraProvider,
   defaultSystem,
@@ -46,6 +50,11 @@ export interface StacMapProps {
   auth?: AuthProviderProps;
   /** Override the STAC Browser external link prefix. */
   stacBrowserUrl?: string;
+  /**
+   * How several matching external viewers are shown on an asset: one "Open
+   * in" menu (`"menu"`, the default) or one button per viewer (`"buttons"`).
+   */
+  assetViewerLayout?: AssetViewerLayout;
   /** Optional footer rendered below the map (e.g. version + changelog). */
   footer?: ReactNode;
   /** Source and layer information for extra maplibre layers */
@@ -78,6 +87,7 @@ export function StacMap({
   queryClient: externalQueryClient,
   auth,
   stacBrowserUrl,
+  assetViewerLayout,
   footer,
   extraLayers,
   examples,
@@ -108,12 +118,14 @@ export function StacMap({
     <QueryClientProvider client={queryClient}>
       <AuthEnabledProvider enabled={!!auth}>
         <StacBrowserUrlProvider url={stacBrowserUrl}>
-          <ExamplesProvider examples={examples}>
-            <MapProvider>
-              <UrlBootstrap defaultHref={defaultHref} />
-              <App footer={footer} extraLayers={extraLayers} />
-            </MapProvider>
-          </ExamplesProvider>
+          <AssetViewerLayoutProvider layout={assetViewerLayout}>
+            <ExamplesProvider examples={examples}>
+              <MapProvider>
+                <UrlBootstrap defaultHref={defaultHref} />
+                <App footer={footer} extraLayers={extraLayers} />
+              </MapProvider>
+            </ExamplesProvider>
+          </AssetViewerLayoutProvider>
         </StacBrowserUrlProvider>
       </AuthEnabledProvider>
     </QueryClientProvider>

@@ -74,6 +74,11 @@ const PARQUET = ["application/vnd.apache.parquet", "application/x-parquet"];
 const FLATGEOBUF = ["application/vnd.flatgeobuf", "application/x-flatgeobuf"];
 const ARROW = ["application/vnd.apache.arrow.file"];
 const CSV = ["text/csv"];
+const KML = [
+  "application/vnd.google-earth.kml+xml",
+  "application/vnd.google-earth.kmz",
+];
+const GPX = ["application/gpx+xml"];
 const COPC = ["application/vnd.laszip+copc"];
 const PMTILES = ["application/vnd.pmtiles"];
 const TILES_3D = ["application/3dtiles+json"];
@@ -209,6 +214,27 @@ export const ASSET_VIEWERS: AssetViewer[] = [
     requireExtension: true,
     fullDownload: true,
     url: (href) => withQuery("https://kepler.gl/demo", { mapUrl: href }),
+  },
+  {
+    // Placemark (the successor of geojson.io, by the same author) fetches
+    // the whole file and picks its importer from the file extension.
+    id: "placemark",
+    name: "Placemark",
+    types: [...GEOJSON, ...CSV, ...FLATGEOBUF, ...KML, ...GPX],
+    extensions: [
+      "geojson",
+      "geojsonl",
+      "csv",
+      "tsv",
+      "fgb",
+      "kml",
+      "kmz",
+      "gpx",
+      "topojson",
+    ],
+    requireExtension: true,
+    fullDownload: true,
+    url: (href) => withQuery("https://play.placemark.io/", { load: href }),
   },
   {
     id: "cog-viewer",

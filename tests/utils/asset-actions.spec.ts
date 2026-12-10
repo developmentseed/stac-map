@@ -43,10 +43,10 @@ describe("getAssetViewers", () => {
     ).toEqual(["cog-viewer"]);
   });
 
-  it("offers geojson.io and kepler.gl for GeoJSON", () => {
+  it("offers geojson.io, kepler.gl and Placemark for GeoJSON", () => {
     expect(
       ids("https://example.com/data.geojson", "application/geo+json")
-    ).toEqual(["geojson-io", "kepler-gl"]);
+    ).toEqual(["geojson-io", "kepler-gl", "placemark"]);
     expect(urlOf("geojson-io", "https://example.com/data.geojson")).toBe(
       "https://geojson.io/#data=data:text/x-url,https%3A%2F%2Fexample.com%2Fdata.geojson"
     );
@@ -59,9 +59,24 @@ describe("getAssetViewers", () => {
     ]);
     // a known extension with an unrelated media type is not enough
     expect(ids("https://example.com/data.csv", "application/json")).toEqual([]);
-    expect(ids("https://example.com/data.fgb")).toEqual(["kepler-gl"]);
+    expect(ids("https://example.com/data.fgb")).toEqual([
+      "kepler-gl",
+      "placemark",
+    ]);
     expect(urlOf("kepler-gl", "https://example.com/data.csv", "text/csv")).toBe(
       "https://kepler.gl/demo?mapUrl=https%3A%2F%2Fexample.com%2Fdata.csv"
+    );
+  });
+
+  it("offers Placemark for KML, GPX and TopoJSON, by extension", () => {
+    expect(ids("https://example.com/a.kml")).toEqual(["placemark"]);
+    expect(ids("https://example.com/a.kmz")).toEqual(["placemark"]);
+    expect(ids("https://example.com/a.gpx", "application/gpx+xml")).toEqual([
+      "placemark",
+    ]);
+    expect(ids("https://example.com/a.topojson")).toEqual(["placemark"]);
+    expect(urlOf("placemark", "https://example.com/a.kml")).toBe(
+      "https://play.placemark.io/?load=https%3A%2F%2Fexample.com%2Fa.kml"
     );
   });
 

@@ -1,3 +1,4 @@
+import { useAssetViewerLayout } from "@/contexts/asset-viewers";
 import type { StacAssets } from "@/types/stac";
 import { getAssetViewers, type AssetViewerLink } from "@/utils/asset-actions";
 import { getBandCount } from "@/utils/stac";
@@ -97,6 +98,7 @@ function HrefButtons({
   href: string;
   asset?: StacAsset;
 }) {
+  const layout = useAssetViewerLayout();
   const isHttp = /^https?:/i.test(href);
   // the media type, roles and `file:size` are the asset's, for its alternate
   // hrefs too
@@ -110,25 +112,36 @@ function HrefButtons({
       })
     : [];
   return (
-    <ButtonGroup size={"2xs"} variant={"surface"} attached>
-      <Clipboard.Root value={href}>
-        <Clipboard.Trigger asChild>
-          <Button>
-            <Clipboard.Indicator />
-            &nbsp;{label}
-          </Button>
-        </Clipboard.Trigger>
-      </Clipboard.Root>
-      {isHttp && (
-        <IconButton asChild aria-label={`Download ${label}`}>
-          <a href={href} download target={"_blank"} rel={"noreferrer"}>
-            <LuDownload />
-          </a>
-        </IconButton>
+    <HStack gap={2} wrap={"wrap"}>
+      <ButtonGroup size={"2xs"} variant={"surface"} attached>
+        <Clipboard.Root value={href}>
+          <Clipboard.Trigger asChild>
+            <Button>
+              <Clipboard.Indicator />
+              &nbsp;{label}
+            </Button>
+          </Clipboard.Trigger>
+        </Clipboard.Root>
+        {isHttp && (
+          <IconButton asChild aria-label={`Download ${label}`}>
+            <a href={href} download target={"_blank"} rel={"noreferrer"}>
+              <LuDownload />
+            </a>
+          </IconButton>
+        )}
+      </ButtonGroup>
+      {viewers.length > 0 && (
+        <ButtonGroup size={"2xs"} variant={"surface"}>
+          {viewers.length > 1 && layout === "menu" ? (
+            <ViewersMenu label={label} viewers={viewers} />
+          ) : (
+            viewers.map((viewer) => (
+              <ViewerButton key={viewer.id} viewer={viewer} />
+            ))
+          )}
+        </ButtonGroup>
       )}
-      {viewers.length === 1 && <ViewerButton viewer={viewers[0]} />}
-      {viewers.length > 1 && <ViewersMenu label={label} viewers={viewers} />}
-    </ButtonGroup>
+    </HStack>
   );
 }
 
