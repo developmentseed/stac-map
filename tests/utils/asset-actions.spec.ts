@@ -208,6 +208,28 @@ describe("getAssetViewers", () => {
     ).toEqual(["supersplat"]);
   });
 
+  it("opens every SuperSplat format", () => {
+    for (const ext of [
+      "splat",
+      "ksplat",
+      "spz",
+      "sog",
+      "lcc",
+      "lcc2",
+      "gsaf",
+    ]) {
+      expect(ids(`https://example.com/s/scene.${ext}`)).toContain("supersplat");
+    }
+    // a plain PLY only when it is said to be a splat
+    expect(ids("https://example.com/s/scene.ply")).not.toContain("supersplat");
+    expect(
+      getAssetViewers({
+        href: "https://example.com/s/scene.ply",
+        roles: ["data", "3dgs"],
+      }).map((viewer) => viewer.id)
+    ).toContain("supersplat");
+  });
+
   it("offers the Zarr viewer for Zarr media types and Icechunk stores", () => {
     expect(
       ids("https://example.com/store.zarr", "application/vnd.zarr; version=3")

@@ -306,18 +306,21 @@ export const ASSET_VIEWERS: AssetViewer[] = [
     },
   },
   {
-    // No registered media type for Gaussian splats yet. Plain PLY is left out:
-    // most PLY files are meshes or point clouds. A `meta.json` (SOG) or
-    // `lod-meta.json` (LOD) only when the media type or a role says splat,
-    // since many unrelated sidecars share those names.
+    // Every format SuperSplat imports (src/import-formats.ts in playcanvas/supersplat): PLY, SPLAT, KSPLAT, SPZ,
+    // SOG, XGRIDS LCC, animated GSAF; unpacked SOG (`meta.json`) and streamed SOG (`lod-meta.json`). No media type
+    // is registered for splats, so a plain `.ply` (most are meshes or point clouds), `meta.json` and
+    // `lod-meta.json` (common sidecar names) only when the media type or a role says splat or Gaussian;
+    // `.compressed.ply` is always a splat.
     id: "supersplat",
     name: "SuperSplat",
-    extensions: ["splat", "ksplat", "spz", "sog"],
+    extensions: ["splat", "ksplat", "spz", "sog", "lcc", "lcc2", "gsaf"],
     test: (asset) => {
       const name = filenameOf(asset.href).toLowerCase();
       if (name.endsWith(".compressed.ply")) return true;
       return (
-        (name === "meta.json" || name === "lod-meta.json") &&
+        (name.endsWith(".ply") ||
+          name === "meta.json" ||
+          name === "lod-meta.json") &&
         isSplatHinted(asset)
       );
     },
@@ -331,7 +334,7 @@ export const ASSET_VIEWERS: AssetViewer[] = [
 
 function isSplatHinted(asset: AssetLike): boolean {
   return [asset.type ?? "", ...(asset.roles ?? [])].some((s) =>
-    /splat/i.test(s)
+    /splat|gaussian|3dgs/i.test(s)
   );
 }
 
