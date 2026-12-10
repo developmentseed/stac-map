@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { ASSET_VIEWERS, getAssetViewers } from "../../src/utils/asset-actions";
+import {
+  ASSET_VIEWERS,
+  MAX_FULL_DOWNLOAD_BYTES,
+  getAssetViewers,
+} from "../../src/utils/asset-actions";
 
 function ids(href: string, type?: string) {
   return getAssetViewers({ href, type }).map((viewer) => viewer.id);
@@ -64,15 +68,46 @@ describe("getAssetViewers", () => {
   it("ignores the query string when reading the extension", () => {
     expect(ids("https://example.com/a.parquet?sig=abc")).toEqual([
       "geoparquet-info",
+      "parquet-table",
       "kepler-gl",
     ]);
+  });
+
+  it("hides the full-download viewers above MAX_FULL_DOWNLOAD_BYTES", () => {
+    const href = "https://example.com/big.parquet";
+    const type = "application/vnd.apache.parquet";
+    const at = (size?: number) =>
+      getAssetViewers({ href, type, size }).map((viewer) => viewer.id);
+    expect(at()).toEqual(["geoparquet-info", "parquet-table", "kepler-gl"]);
+    expect(at(MAX_FULL_DOWNLOAD_BYTES)).toContain("kepler-gl");
+    expect(at(MAX_FULL_DOWNLOAD_BYTES + 1)).toEqual([
+      "geoparquet-info",
+      "parquet-table",
+    ]);
+    const glb = (size?: number) =>
+      getAssetViewers({ href: "https://example.com/m.glb", size }).map(
+        (viewer) => viewer.id
+      );
+    expect(glb(1e9)).toEqual([]);
+    // the links say which viewers download the whole file
+    expect(
+      getAssetViewers({ href, type })
+        .filter((viewer) => viewer.fullDownload)
+        .map((viewer) => viewer.id)
+    ).toEqual(["kepler-gl"]);
+  });
+
+  it("passes parquet-table its iframe mode", () => {
+    expect(urlOf("parquet-table", "https://example.com/a.parquet")).toBe(
+      "https://source-cooperative.github.io/parquet-table/?iframe=true&url=https%3A%2F%2Fexample.com%2Fa.parquet"
+    );
   });
 
   it("offers the 3D Tiles viewers", () => {
     const href = "https://example.com/tileset.json";
     expect(ids(href, "application/3dtiles+json")).toEqual([
-      "3d-tiles-renderer",
       "cesium-sandcastle",
+      "3d-tiles-renderer",
     ]);
     expect(urlOf("3d-tiles-renderer", href, "application/3dtiles+json")).toBe(
       "https://nasa-ammos.github.io/3DTilesRendererJS/three/index.html#https://example.com/tileset.json"
@@ -122,9 +157,16 @@ describe("getAssetViewers", () => {
   it("offers mesh viewers and keeps PLY out of the splat viewer", () => {
     expect(ids("https://example.com/model.glb")).toEqual(["f3d", "threepipe"]);
     expect(ids("https://example.com/model.ply")).toEqual(["f3d", "threepipe"]);
+    expect(ids("https://example.com/model.3mf")).toEqual(["threepipe"]);
+    expect(ids("https://example.com/scene.compressed.ply")).toEqual([
+      "f3d",
+      "threepipe",
+      "supersplat",
+    ]);
     expect(urlOf("f3d", "https://example.com/model.glb")).toBe(
-      "https://f3d.app/viewer#model=https%3A%2F%2Fexample.com%2Fmodel.glb"
+      "https://f3d.app/viewer/#model=https%3A%2F%2Fexample.com%2Fmodel.glb"
     );
+    expect(ids("https://example.com/model.gltf")).toEqual(["threepipe"]);
   });
 
   it("passes the file name to SuperSplat", () => {
@@ -138,10 +180,39 @@ describe("getAssetViewers", () => {
     expect(url.searchParams.get("filename")).toBe("scene.spz");
   });
 
-  it("offers the Zarr viewer for Zarr media types", () => {
+  it("tells ThreePipe the format when the href has no extension", () => {
+    const url = new URL(
+      urlOf("threepipe", "https://example.com/blob/123", "model/gltf-binary")!
+    );
+    expect(url.searchParams.get("ext")).toBe("glb");
+    expect(
+      new URL(
+        urlOf("threepipe", "https://example.com/m.glb")!
+      ).searchParams.has("ext")
+    ).toBe(false);
+  });
+
+  it("opens meta.json in SuperSplat only when it is said to be a splat", () => {
+    expect(ids("https://example.com/s/meta.json", "application/json")).toEqual(
+      []
+    );
+    expect(
+      getAssetViewers({
+        href: "https://example.com/s/meta.json",
+        type: "application/json",
+        roles: ["data", "gaussian-splat"],
+      }).map((viewer) => viewer.id)
+    ).toEqual(["supersplat"]);
+    expect(
+      ids("https://example.com/s/lod-meta.json", "application/vnd.splat")
+    ).toEqual(["supersplat"]);
+  });
+
+  it("offers the Zarr viewer for Zarr media types and Icechunk stores", () => {
     expect(
       ids("https://example.com/store.zarr", "application/vnd.zarr; version=3")
     ).toEqual(["zarr-viewer"]);
+    expect(ids("https://example.com/repo.icechunk/")).toEqual(["zarr-viewer"]);
   });
 
   it("accepts a custom list of viewers", () => {

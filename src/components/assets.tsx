@@ -70,7 +70,7 @@ function AssetCard({
             <HrefButtons
               label={scheme ?? "href"}
               href={asset.href}
-              type={asset.type}
+              asset={asset}
             />
             {alternate &&
               Object.entries(alternate).map(([altKey, alt]) => (
@@ -78,7 +78,7 @@ function AssetCard({
                   key={altKey}
                   label={altKey}
                   href={alt.href}
-                  type={asset.type}
+                  asset={asset}
                 />
               ))}
           </HStack>
@@ -91,14 +91,24 @@ function AssetCard({
 function HrefButtons({
   label,
   href,
-  type,
+  asset,
 }: {
   label: string;
   href: string;
-  type?: string;
+  asset?: StacAsset;
 }) {
   const isHttp = /^https?:/i.test(href);
-  const viewers = isHttp ? getAssetViewers({ href, type }) : [];
+  // the media type, roles and `file:size` are the asset's, for its alternate
+  // hrefs too
+  const size = asset?.["file:size"];
+  const viewers = isHttp
+    ? getAssetViewers({
+        href,
+        type: asset?.type,
+        roles: asset?.roles,
+        size: typeof size === "number" ? size : undefined,
+      })
+    : [];
   return (
     <ButtonGroup size={"2xs"} variant={"surface"} attached>
       <Clipboard.Root value={href}>
