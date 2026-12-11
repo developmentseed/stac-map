@@ -1,8 +1,4 @@
 import {
-  AssetViewerLayoutProvider,
-  type AssetViewerLayout,
-} from "@/contexts/asset-viewers";
-import {
   Box,
   ChakraProvider,
   defaultSystem,
@@ -18,6 +14,10 @@ import {
 } from "react-map-gl/maplibre";
 import { AuthProvider, type AuthProviderProps } from "react-oidc-context";
 import type { Example } from "../constants";
+import {
+  AssetViewerLayoutProvider,
+  type AssetViewerLayout,
+} from "../contexts/asset-viewers";
 import { AuthEnabledProvider } from "../contexts/auth-enabled";
 import { ExamplesProvider } from "../contexts/examples";
 import { StacBrowserUrlProvider } from "../contexts/stac-browser";
