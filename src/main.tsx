@@ -20,6 +20,8 @@ const auth = buildAuth({
 const defaultHref = import.meta.env.VITE_DEFAULT_HREF as string | undefined;
 const stacBrowserUrl = import.meta.env.VITE_STAC_BROWSER_URL as
   string | undefined;
+const assetViewerLayout =
+  import.meta.env.VITE_ASSET_VIEWER_LAYOUT === "buttons" ? "buttons" : "menu";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -28,6 +30,7 @@ createRoot(document.getElementById("root")!).render(
         defaultHref={defaultHref}
         auth={auth}
         stacBrowserUrl={stacBrowserUrl}
+        assetViewerLayout={assetViewerLayout}
         footer={<Footer version={version} changelog={changelog} />}
       />
     </div>

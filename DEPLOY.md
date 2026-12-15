@@ -11,13 +11,14 @@ If you only need to customize a few things, you can clone this repository and co
 See [deploy.yaml](./.github/workflows/deploy.yaml) for a (drop-dead simple) example of deploying this application as a static site via Github Pages.
 The environment variables available are:
 
-| Variable                | Description                                          | Default                                                   |
-| ----------------------- | ---------------------------------------------------- | --------------------------------------------------------- |
-| `VITE_BASE_PATH`        | URL path prefix (e.g., `/my-app/`)                   | `/stac-map/`                                              |
-| `VITE_DEFAULT_HREF`     | STAC resource to load on startup                     | None (shows intro)                                        |
-| `VITE_AUTH_AUTHORITY`   | The OIDC authority to use for auth                   | None                                                      |
-| `VITE_AUTH_CLIENT_ID`   | The OIDC client id to use for auth                   | None                                                      |
-| `VITE_STAC_BROWSER_URL` | URL prefix for "Open in STAC Browser" external links | `https://radiantearth.github.io/stac-browser/#/external/` |
+| Variable                   | Description                                                                                                                | Default                                                   |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| `VITE_BASE_PATH`           | URL path prefix (e.g., `/my-app/`)                                                                                         | `/stac-map/`                                              |
+| `VITE_DEFAULT_HREF`        | STAC resource to load on startup                                                                                           | None (shows intro)                                        |
+| `VITE_AUTH_AUTHORITY`      | The OIDC authority to use for auth                                                                                         | None                                                      |
+| `VITE_AUTH_CLIENT_ID`      | The OIDC client id to use for auth                                                                                         | None                                                      |
+| `VITE_STAC_BROWSER_URL`    | URL prefix for "Open in STAC Browser" external links                                                                       | `https://radiantearth.github.io/stac-browser/#/external/` |
+| `VITE_ASSET_VIEWER_LAYOUT` | How several external viewers matching an asset are shown: `menu` (one "Open in" menu) or `buttons` (one button per viewer) | `menu`                                                    |
 
 Example:
 
