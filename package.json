@@ -46,7 +46,6 @@
     "@deck.gl/mapbox": "^9.3.1",
     "@developmentseed/deck.gl-geotiff": "^0.10.0",
     "@developmentseed/geotiff": "^0.10.0",
-    "@developmentseed/proj": "^0.10.0",
     "@devseed-ui/collecticons-chakra": "^4.0.0",
     "@duckdb/duckdb-wasm": "^1.32.0",
     "@geoarrow/deck.gl-layers": "^0.3.2",
