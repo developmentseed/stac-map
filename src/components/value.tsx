@@ -166,7 +166,12 @@ function Root({ value, link }: { value: StacValue; link: StacLink }) {
   }, [result]);
 
   return searchLink && value.type === "Collection" ? (
-    <Search link={searchLink} collection={value} key={value.id} />
+    <Search
+      link={searchLink}
+      collection={value}
+      conformsTo={(result.data as { conformsTo?: string[] }).conformsTo}
+      key={value.id}
+    />
   ) : null;
 }
 
