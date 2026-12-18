@@ -2,6 +2,7 @@ import { useStacValue } from "@/hooks/stac";
 import { useStore } from "@/store";
 import type { StacAssets, StacValue } from "@/types/stac";
 import { exceedsMercatorBounds } from "@/utils/projection";
+import { getSearchKey } from "@/utils/search-params";
 import {
   conformsToFreeTextCollectionSearch,
   getLink,
@@ -166,7 +167,13 @@ function Root({ value, link }: { value: StacValue; link: StacLink }) {
   }, [result]);
 
   return searchLink && value.type === "Collection" ? (
-    <Search link={searchLink} collection={value} key={value.id} />
+    // Key on the catalog search link and the collection, so a change of either
+    // mounts a new panel with fresh state.
+    <Search
+      link={searchLink}
+      collection={value}
+      key={getSearchKey(searchLink.href, value.id)}
+    />
   ) : null;
 }
 
