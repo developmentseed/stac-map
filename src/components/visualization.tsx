@@ -17,10 +17,10 @@ import {
 } from "@chakra-ui/react";
 import {
   COGLayer,
+  COGSource,
   MosaicLayer,
-  type MosaicSource,
+  type MosaicItem,
 } from "@developmentseed/deck.gl-geotiff";
-import { epsgResolver } from "@developmentseed/proj";
 import { useEffect, useMemo, useState } from "react";
 import { LuEye, LuEyeOff } from "react-icons/lu";
 import type { StacAsset, StacItem, StacLink } from "stac-ts";
@@ -148,12 +148,12 @@ export default function Visualization({
         pipeline
           ? new COGLayer<SingleBandTileData>({
               id: layerId,
-              geotiff: selectedCogGeotiff,
+              source: selectedCogGeotiff,
               ...pipeline,
             })
           : new COGLayer({
               id: layerId,
-              geotiff: selectedCogGeotiff,
+              source: selectedCogGeotiff,
             })
       );
       return () => setLayer(layerId, undefined);
@@ -279,7 +279,7 @@ function PageLayer({
         return item;
       })
       .filter(
-        (item): item is StacItem & MosaicSource =>
+        (item): item is StacItem & MosaicItem =>
           !!item.bbox && !!item.assets.cog
       );
   }, [page, assetKey]);
@@ -294,27 +294,20 @@ function PageLayer({
       id,
       new MosaicLayer({
         id,
-        sources,
-        getSource: async (source) => loadGeoTIFF(source.assets.cog.href),
-        renderSource: (source, { data, signal }) => {
-          if (!data) return null;
-          const href = source.assets.cog.href;
-          const range = resolveBandRange(source.assets[assetKey], data);
-          const pipeline = singleBandPipeline(data, range);
+        data: sources,
+        getSource: async (item, { signal }) =>
+          COGSource.open(await loadGeoTIFF(item.assets.cog.href), { signal }),
+        renderSource: (item, { source, subLayerProps }) => {
+          if (!source) return null;
+          const range = resolveBandRange(item.assets[assetKey], source.geotiff);
+          const pipeline = singleBandPipeline(source.geotiff, range);
           return pipeline
             ? new COGLayer<SingleBandTileData>({
-                id: `cog-${href}`,
-                epsgResolver,
-                geotiff: data,
-                signal,
+                ...subLayerProps,
+                source,
                 ...pipeline,
               })
-            : new COGLayer({
-                id: `cog-${href}`,
-                epsgResolver,
-                geotiff: data,
-                signal,
-              });
+            : new COGLayer({ ...subLayerProps, source });
         },
       })
     );
