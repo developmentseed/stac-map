@@ -1,5 +1,5 @@
 import { useCql2Wasm } from "@/hooks/stac";
-import { type BBox2D, useStore } from "@/store";
+import { type BBox2D, type SearchParams, useStore } from "@/store";
 import type { StacItemCollection } from "@/types/stac";
 import { buildCql2Json, type QueryableFilter } from "@/utils/cql2";
 import {
@@ -26,7 +26,7 @@ import {
   Stack,
 } from "@chakra-ui/react";
 import { useInfiniteQuery } from "@tanstack/react-query";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { LuFileSearch2, LuFrame, LuSettings2, LuX } from "react-icons/lu";
 import { useMap } from "react-map-gl/maplibre";
 import type { StacCollection, StacLink } from "stac-ts";
@@ -38,6 +38,27 @@ import { ErrorAlert } from "./ui/error-alert";
 import PaginationBar from "./ui/pagination-bar";
 import Section from "./ui/section";
 import Visualization from "./visualization";
+
+const EMPTY_QUERYABLES: Record<string, QueryableFilter> = {};
+
+/**
+ * Get the search parameters to use when the store has no entry for a
+ * collection. Values from the page URL come first, then the collection extent.
+ */
+function getDefaultSearchParams(collection: StacCollection): SearchParams {
+  const initial = useStore.getState().initialSearchParams;
+  return {
+    startDatetime:
+      initial?.startDatetime ??
+      toDatetimeInputValue(collection.extent?.temporal?.interval?.[0]?.[0]),
+    endDatetime:
+      initial?.endDatetime ??
+      toDatetimeInputValue(collection.extent?.temporal?.interval?.[0]?.[1]),
+    limit: initial?.limit ?? "",
+    bbox: initial?.bbox,
+    queryables: initial?.queryables ?? {},
+  };
+}
 
 export default function Search({
   link,
@@ -53,60 +74,51 @@ export default function Search({
   );
   const setActiveSearchKey = useStore((store) => store.setActiveSearchKey);
   const [isFetchingAll, setIsFetchingAll] = useState(false);
-  const [startDatetime, setStartDatetime] = useState(
-    () =>
-      useStore.getState().searchParams[searchKey]?.startDatetime ??
-      useStore.getState().initialSearchParams?.startDatetime ??
-      toDatetimeInputValue(collection.extent?.temporal?.interval?.[0]?.[0])
+
+  // The store is the source of truth, so a host can call `setSearchParams`
+  // at any time and the panel shows the new values. Until the store has an
+  // entry for this key, use the URL parameters or the collection extent.
+  const storedParams = useStore((store) => store.searchParams[searchKey]);
+  const defaultParams = useMemo(
+    () => getDefaultSearchParams(collection),
+    [collection]
   );
-  const [endDatetime, setEndDatetime] = useState(
-    () =>
-      useStore.getState().searchParams[searchKey]?.endDatetime ??
-      useStore.getState().initialSearchParams?.endDatetime ??
-      toDatetimeInputValue(collection.extent?.temporal?.interval?.[0]?.[1])
-  );
-  const [limit, setLimit] = useState(
-    () =>
-      useStore.getState().searchParams[searchKey]?.limit ??
-      useStore.getState().initialSearchParams?.limit ??
-      ""
-  );
-  const [bbox, setBbox] = useState<BBox2D | undefined>(
-    () =>
-      useStore.getState().searchParams[searchKey]?.bbox ??
-      useStore.getState().initialSearchParams?.bbox
-  );
-  const [queryables, setQueryables] = useState<Record<string, QueryableFilter>>(
-    () =>
-      useStore.getState().searchParams[searchKey]?.queryables ??
-      useStore.getState().initialSearchParams?.queryables ??
-      {}
-  );
+  const params = storedParams ?? defaultParams;
+  const { startDatetime, endDatetime, limit, bbox } = params;
+  const queryables = params.queryables ?? EMPTY_QUERYABLES;
   const { map } = useMap();
 
-  useEffect(() => {
-    setSearchParams(searchKey, {
-      startDatetime,
-      endDatetime,
-      limit,
-      bbox,
-      queryables,
-    });
-  }, [
-    searchKey,
-    startDatetime,
-    endDatetime,
-    limit,
-    bbox,
-    queryables,
-    setSearchParams,
-  ]);
+  const updateSearchParams = useCallback(
+    (patch: Partial<SearchParams>) =>
+      setSearchParams(searchKey, {
+        ...(useStore.getState().searchParams[searchKey] ?? defaultParams),
+        ...patch,
+      }),
+    [searchKey, defaultParams, setSearchParams]
+  );
+  const setStartDatetime = (value: string) =>
+    updateSearchParams({ startDatetime: value });
+  const setEndDatetime = (value: string) =>
+    updateSearchParams({ endDatetime: value });
+  const setLimit = (value: string) => updateSearchParams({ limit: value });
+  const setBbox = (value: BBox2D | undefined) =>
+    updateSearchParams({ bbox: value });
+  const setQueryables = (value: Record<string, QueryableFilter>) =>
+    updateSearchParams({ queryables: value });
 
   useEffect(() => {
+    if (!useStore.getState().searchParams[searchKey])
+      setSearchParams(searchKey, defaultParams);
     if (useStore.getState().initialSearchParams) setInitialSearchParams(null);
     setActiveSearchKey(searchKey);
     return () => setActiveSearchKey(null);
-  }, [searchKey, setInitialSearchParams, setActiveSearchKey]);
+  }, [
+    searchKey,
+    defaultParams,
+    setSearchParams,
+    setInitialSearchParams,
+    setActiveSearchKey,
+  ]);
 
   const startBoundMs = useMemo(
     () => toMs(collection.extent?.temporal?.interval?.[0]?.[0]),
