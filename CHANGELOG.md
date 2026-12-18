@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/developmentseed/stac-map/compare/v2.5.0...v3.0.0) (2026-12-18)
+
+
+### ⚠ BREAKING CHANGES
+
+* move DEFAULT_RANGE_READ…
+
+### <li>refactor
+
+* move DEFAULT_RANGE_READ… ([f84876f](https://github.com/developmentseed/stac-map/commit/f84876f649e6258fee3c90569503fcbdb3060a58))
+
 ## [2.5.0](https://github.com/developmentseed/stac-map/compare/v2.4.4...v2.5.0) (2026-11-24)
 
 
