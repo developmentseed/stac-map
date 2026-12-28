@@ -1941,32 +1941,32 @@
     argparse "~1.0.9"
     string-argv "~0.3.1"
 
-"@shikijs/core@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/core/-/core-4.6.1.tgz#429b9dd4b22c7a2f5b6ba9c95dbc23fc74f1c090"
-  integrity sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==
+"@shikijs/core@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/core/-/core-4.8.2.tgz#a5b9507eafca473c0eb067ad7256c0c1e46a5c1a"
+  integrity sha512-rMESIYZqufQXLjyBv2L+wZyXLmzS7/GEs0+XMCbiVO9jEBSYWWXZ83HZvCMtJPyrDQ0yQgUafBGQQa2//Hd9Rg==
   dependencies:
-    "@shikijs/primitive" "4.6.1"
-    "@shikijs/types" "4.6.1"
+    "@shikijs/primitive" "4.8.2"
+    "@shikijs/types" "4.8.2"
     "@shikijs/vscode-textmate" "^10.1.0"
     "@types/hast" "^3.0.5"
-    hast-util-to-html "^9.0.6"
+    hast-util-to-html "^9.0.7"
 
-"@shikijs/engine-javascript@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/engine-javascript/-/engine-javascript-4.6.1.tgz#4b95a6f0809a880532ab20187523381a4390dd07"
-  integrity sha512-d7Vncc6tOchNie/VwtPpGZwQkG3JObZssJW0Hx9/0aPYYxmYCHznV5nwr8UkYOIDqBcPgAluLQyVlvPnJCSpaQ==
+"@shikijs/engine-javascript@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/engine-javascript/-/engine-javascript-4.8.2.tgz#ad961eb4a0e69e9324a7efc93db0f9866721e097"
+  integrity sha512-tcSrfkfTyEhDWTQfELVwN44Mnn0oDsjJ0mPEZlblkw7h+zlwusImgMnPqXHclwtoKBaClXJzgWLJj1BUPHarbQ==
   dependencies:
-    "@shikijs/types" "4.6.1"
+    "@shikijs/types" "4.8.2"
     "@shikijs/vscode-textmate" "^10.1.0"
     oniguruma-to-es "^4.3.6"
 
-"@shikijs/engine-oniguruma@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/engine-oniguruma/-/engine-oniguruma-4.6.1.tgz#7f09a92656e3c4f60821df334894675c840d6211"
-  integrity sha512-wunjYWBE9BPCWoGzS/kKFBJ9u0sX1a9nnxngZVXqvkF4/VwYwNmeBGxGKh329jNW6Y1U1B5mNyySedWVMPIPbA==
+"@shikijs/engine-oniguruma@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/engine-oniguruma/-/engine-oniguruma-4.8.2.tgz#061676035ad87081dd02da1bb39b45666f0a2987"
+  integrity sha512-gmzIrXk7LHQR7X8OzvLy18KKPNEPMySj9DRuwDWNJCEYCEpzBClj916FJBEPGo82tjWBiAT1LIWIvIsIbRC91Q==
   dependencies:
-    "@shikijs/types" "4.6.1"
+    "@shikijs/types" "4.8.2"
     "@shikijs/vscode-textmate" "^10.1.0"
 
 "@shikijs/engine-oniguruma@^3.23.0":
@@ -1977,12 +1977,12 @@
     "@shikijs/types" "3.23.0"
     "@shikijs/vscode-textmate" "^10.0.2"
 
-"@shikijs/langs@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/langs/-/langs-4.6.1.tgz#4135b707472d4ec6a9167b4f19cb82828db382d8"
-  integrity sha512-i03/MF+GCF4BlafJuojpJEcq6oDXNSRJ3BECJbts/C+s/EZG7m/T76RVxzOZloiKgxLyEt4pmfOvXgl2fJno7Q==
+"@shikijs/langs@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/langs/-/langs-4.8.2.tgz#b481393c035dd9d03bf1a93074ee0413cab357ef"
+  integrity sha512-DwvaeTvHw9wx3FpM6rhNWomAHaf2NdaLgip2vQPGPzisNBUdhw0M4Emg1ZxoqRRQ3KxrvEDdGcFiMgSxo6/0ow==
   dependencies:
-    "@shikijs/types" "4.6.1"
+    "@shikijs/types" "4.8.2"
 
 "@shikijs/langs@^3.23.0":
   version "3.23.0"
@@ -1991,21 +1991,21 @@
   dependencies:
     "@shikijs/types" "3.23.0"
 
-"@shikijs/primitive@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/primitive/-/primitive-4.6.1.tgz#3165d0cdad8ba41e41eadde849c7893251bffe67"
-  integrity sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==
+"@shikijs/primitive@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/primitive/-/primitive-4.8.2.tgz#7b46d96357b8f12a67498604dd67cce0b2e5aecc"
+  integrity sha512-ZN7mPn4grhOTThKby24l8YcztnZ7WRxTTI3SNTGsdLN6htm6RCy4eA2EstpeMdP785lDNQUCN5AUIl/y6PJUrA==
   dependencies:
-    "@shikijs/types" "4.6.1"
+    "@shikijs/types" "4.8.2"
     "@shikijs/vscode-textmate" "^10.1.0"
     "@types/hast" "^3.0.5"
 
-"@shikijs/themes@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/themes/-/themes-4.6.1.tgz#e1ca5f758daca4cb6b9566f7be664882f086b033"
-  integrity sha512-o2HwYlLvvxmVug8UGrCTrMhgRhNSya393fgH5gZR2KKthhAUCmTHmUdME/qIGtSKlmWCtyoi8CCTjtpFEdTJJA==
+"@shikijs/themes@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/themes/-/themes-4.8.2.tgz#9cccd3d9a95534160ce02d725102f3800f0d5692"
+  integrity sha512-8B2Q36LFX7PoESCpaa72sf/xjLp3rCgji2i6KYLu3rDZqQ9Y3ZZZaahWDxxLp/uT5twpigBWnzY3ld829KrLzQ==
   dependencies:
-    "@shikijs/types" "4.6.1"
+    "@shikijs/types" "4.8.2"
 
 "@shikijs/themes@^3.23.0":
   version "3.23.0"
@@ -2022,10 +2022,10 @@
     "@shikijs/vscode-textmate" "^10.0.2"
     "@types/hast" "^3.0.4"
 
-"@shikijs/types@4.6.1":
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/@shikijs/types/-/types-4.6.1.tgz#3296c839c59ecc3d4dea637439f906cd1a738fe7"
-  integrity sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==
+"@shikijs/types@4.8.2":
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/@shikijs/types/-/types-4.8.2.tgz#fa69d9bfc957f4e5478777b1c35eec6160ec298b"
+  integrity sha512-j1C8J7ZlbQSzjye9hN28dYqO5NZw4D3ri8MQ8GdAThSqpk7Ib1QEKaV6s9LB3RZJfwFGeH4CGnaIWX8pBG90yA==
   dependencies:
     "@shikijs/vscode-textmate" "^10.1.0"
     "@types/hast" "^3.0.5"
@@ -4447,10 +4447,10 @@ hasown@^2.0.4:
   dependencies:
     function-bind "^1.1.2"
 
-hast-util-to-html@^9.0.6:
-  version "9.0.6"
-  resolved "https://registry.yarnpkg.com/hast-util-to-html/-/hast-util-to-html-9.0.6.tgz#249d71c9d2549b4c4953230e9327e5e6d6a22025"
-  integrity sha512-1SZUxCN3TtJAE7e2BQN2MBHsoZ1gnmi9GoCP5Di59CSWptIezSAW09yDZyVbanb78V9eCwrKqdQsjtfVTxYHWA==
+hast-util-to-html@^9.0.7:
+  version "9.0.7"
+  resolved "https://registry.yarnpkg.com/hast-util-to-html/-/hast-util-to-html-9.0.7.tgz#c57ebbf2ccd2cf8f441f59fc4f0c9ec7376d4f03"
+  integrity sha512-HYNDA3qdnzUPitY/LcQm1nWs8z0cWFNH1Nz09jdI/tXifAqF7h3+jrLl4S/b9Mi4VSjn0Dsn54ctuTV6zhBthA==
   dependencies:
     "@types/hast" "^3.0.0"
     "@types/unist" "^3.0.0"
@@ -5984,16 +5984,16 @@ shebang-regex@^3.0.0:
   integrity sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==
 
 shiki@^4.0.2:
-  version "4.6.1"
-  resolved "https://registry.yarnpkg.com/shiki/-/shiki-4.6.1.tgz#9ca83bcbc16f27935ba35f292c1ad73235b359c2"
-  integrity sha512-5DTMpgkOtBExDcBueXJZ/KcJ9CJtmrlg43cRn/5NMpAHqVfArgwFWatKpG4aJw48t3lv+/8edZ/i/ieYpzaIRA==
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/shiki/-/shiki-4.8.2.tgz#9e5711533e9e6a46728ada4e091c49bc4fe7dc0e"
+  integrity sha512-2lIsVqVzjo8jWNhjCFl1RHKDtDahUz/NhiTKxbOgGb708zUXQOaZDyYl84ADhYOo8KNnRmhp9rP9dsUNCffIqA==
   dependencies:
-    "@shikijs/core" "4.6.1"
-    "@shikijs/engine-javascript" "4.6.1"
-    "@shikijs/engine-oniguruma" "4.6.1"
-    "@shikijs/langs" "4.6.1"
-    "@shikijs/themes" "4.6.1"
-    "@shikijs/types" "4.6.1"
+    "@shikijs/core" "4.8.2"
+    "@shikijs/engine-javascript" "4.8.2"
+    "@shikijs/engine-oniguruma" "4.8.2"
+    "@shikijs/langs" "4.8.2"
+    "@shikijs/themes" "4.8.2"
+    "@shikijs/types" "4.8.2"
     "@shikijs/vscode-textmate" "^10.1.0"
     "@types/hast" "^3.0.5"
 
@@ -6618,9 +6618,9 @@ zstd-codec@^0.1:
   integrity sha512-v3fyjpK8S/dpY/X5WxqTK3IoCnp/ZOLxn144GZVlNUjtwAchzrVo03h+oMATFhCIiJ5KTr4V3vDQQYz4RU684g==
 
 zustand@^5.0.12, zustand@^5.1.0:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.1.0.tgz#739f981fa5427f3d3704705726e9c821671b307f"
-  integrity sha512-ciJZlP48M1PTQbVQq81CGVFxHTLpZNrFjKqwjtCU34AWuXTZT/jrF3p9+fI84Cf1eSCMLapxqBy/SNTfwOBuqA==
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.1.1.tgz#c1fee6b063db9f1793d5fb70e293f2e7cf1704ef"
+  integrity sha512-gFaQOZA92bF7cdh3zdiL66Xu3tXPqiSTzCmQBUYqGwwOaEUX+khKyJfY4mSauIOuZ2fJ7f02roWTGBFwa5a0cg==
 
 zwitch@^2.0.0, zwitch@^2.0.4:
   version "2.0.4"
