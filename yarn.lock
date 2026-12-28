@@ -301,38 +301,35 @@
   resolved "https://registry.yarnpkg.com/@cogeotiff/core/-/core-9.5.0.tgz#8d2ecaf2ea198096ea7150e94c16929f8544b281"
   integrity sha512-BsBlk8UGq9b8aIlUliKweS2V48KK8O3xORjd+IZLBxErr0kHP1WmWnqBRG+JcmNGoPMaE4lUHl/YVbY9UHLr+A==
 
-"@deck.gl/aggregation-layers@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/aggregation-layers/-/aggregation-layers-9.4.2.tgz#bfa887fced53b60257005527bc44a124fc1a3106"
-  integrity sha512-c6eG77vvMzNnJQ7gQVUAQILRTnfdbWFXvwOULCJ+2oDWh+E6ophTSVbi8TICm6TYGF2iOnPrur2RSlFA3ybzMQ==
+"@deck.gl/aggregation-layers@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/aggregation-layers/-/aggregation-layers-10.0.0.tgz#1e4e518246db7f987b9b8a56a32168263e2c5793"
+  integrity sha512-F9o5sj5RTS4Oyq9tewuUDCi4P7ce+xSMvx6jObfYGzdswZDHsdk2zsQHj/3DhoyrHaIDfJ9WEoXwev/r1YnOEA==
   dependencies:
-    "@luma.gl/shadertools" "^9.4.2"
-    "@math.gl/core" "^4.1.0"
-    "@math.gl/web-mercator" "^4.1.0"
+    "@luma.gl/graph" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
+    "@math.gl/geospatial" "~5.0.6"
     d3-hexbin "^0.2.1"
 
-"@deck.gl/arcgis@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/arcgis/-/arcgis-9.4.2.tgz#28f13d2e7960e36816c16b1df91e969a11ddad6e"
-  integrity sha512-mBATy2lEjZ8VmSTC9tXuozRCWvSAV3a7dGymzlsSF7amXqI64cL1HnbcTA4HLmnOKX86s5zrq2UXMZ3ALZNB/Q==
+"@deck.gl/arcgis@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/arcgis/-/arcgis-10.0.0.tgz#b56b8c57f14eb760fe0a5cb3de69e2ecfedd5c3c"
+  integrity sha512-C6Q5hei61ASr7+9vAvqRXFfZX+z5GThnYJlzXWWrPL3I42AqPfHyAGGrX8KPZK1Th9HhKNpv9Ecr+/8V+iIVuQ==
   dependencies:
     esri-loader "^3.7.0"
 
-"@deck.gl/carto@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/carto/-/carto-9.4.2.tgz#65fad702723ec3e5c37cc09eea4a02e699289463"
-  integrity sha512-ezd+cfcXg50l4yiUH5IEQp8dxQfcIxdZ5cpazJwBV23YhP4Bsde0lxHQQtIkaT22o+pDsovNKEEnjwpKl1cfCg==
+"@deck.gl/carto@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/carto/-/carto-10.0.0.tgz#66b072bf15e17dfd9f4a876f4f736d2b822e34f8"
+  integrity sha512-T5v/DLwSNRgVJFUP66i/DpLge6lFJbszBNInnsnyYzeoAqu5QblKi9WekMSreumrc+X+DIGVpBD40LKFvGbFRw==
   dependencies:
     "@carto/api-client" "^0.5.19"
-    "@loaders.gl/compression" "^4.4.3"
-    "@loaders.gl/gis" "^4.4.3"
-    "@loaders.gl/loader-utils" "^4.4.3"
-    "@loaders.gl/mvt" "^4.4.3"
-    "@loaders.gl/schema" "^4.4.3"
-    "@loaders.gl/tiles" "^4.4.3"
-    "@luma.gl/core" "^9.4.2"
-    "@luma.gl/shadertools" "^9.4.2"
-    "@math.gl/web-mercator" "^4.1.0"
+    "@loaders.gl/compression" "~5.0.10"
+    "@loaders.gl/core" "~5.0.10"
+    "@luma.gl/core" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/geospatial" "~5.0.6"
     "@types/d3-array" "^3.0.2"
     "@types/d3-color" "^3.1.3"
     "@types/d3-scale" "^3.0.0"
@@ -347,7 +344,27 @@
     pbf "^3.2.1"
     quadbin "^0.4.0"
 
-"@deck.gl/core@9.4.2", "@deck.gl/core@^9.3.1":
+"@deck.gl/core@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/core/-/core-10.0.0.tgz#580d45edbf333c13012ff08e7a80c7927e2ac041"
+  integrity sha512-PubJmwDuOpO7rwye6Hf+tBccxRKc+MDfozIuebU6AoGKjVac5swfulISgpGMU0/5B68TRc0uDIlWYtix2i/JcQ==
+  dependencies:
+    "@loaders.gl/core" "~5.0.10"
+    "@loaders.gl/images" "~5.0.10"
+    "@luma.gl/core" "~10.0.7"
+    "@luma.gl/engine" "~10.0.7"
+    "@luma.gl/graph" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
+    "@math.gl/earth" "~5.0.6"
+    "@math.gl/geospatial" "~5.0.6"
+    "@math.gl/sql" "~5.0.6"
+    "@types/offscreencanvas" "^2019.6.4"
+    gl-matrix "^3.0.0"
+    mjolnir.js "^3.1.1"
+    probe.gl "~5.0.0"
+
+"@deck.gl/core@^9.3.1":
   version "9.4.2"
   resolved "https://registry.yarnpkg.com/@deck.gl/core/-/core-9.4.2.tgz#41f33e2cc01660d2a5721aa787f4d8905c57cf02"
   integrity sha512-zA7X/iqxlHqMVTVM36sO9MOGrV+/pS8yHUwm4OEZVlsnqPqQLO1GEGhhiyhl6PbGUOKWGXejdWLQURsuHQLIag==
@@ -370,55 +387,69 @@
     gl-matrix "^3.0.0"
     mjolnir.js "^3.1.1"
 
-"@deck.gl/extensions@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/extensions/-/extensions-9.4.2.tgz#4fe20ad573c73f60dd99a16d78421e9b0fd94b43"
-  integrity sha512-k3GHaQBGW1MJe5COZe8hlgi1/2AGsQYX/sebQRrP4h3/DJiVBVNX3XQw+giGgceU8EL/IbfhO0C84+YswqCOFg==
+"@deck.gl/extensions@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/extensions/-/extensions-10.0.0.tgz#c7e079f2a5fef0dc5ce9fd30870a20137b702630"
+  integrity sha512-A444R1P43Oz6kXwypyM3jBIBG//7XiN08Gmfec6vpVERmCJ2BqRqGta8riWSUMvAjjqumx0LHev+ZSNCN0aAXA==
   dependencies:
-    "@luma.gl/shadertools" "^9.4.2"
-    "@luma.gl/webgl" "^9.4.2"
-    "@math.gl/core" "^4.1.0"
+    "@luma.gl/core" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
 
-"@deck.gl/geo-layers@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/geo-layers/-/geo-layers-9.4.2.tgz#76a0b75e2621bbe118021f52bba0002a7460f9d1"
-  integrity sha512-Jn3jSX8FK6yW8PzjYxD9SV5cxvBMNSznz8VpI///fN2inf6k3MLt904GHuC+Cw11fpTdfI5afyY4OmoYNDvldA==
+"@deck.gl/geo-layers@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/geo-layers/-/geo-layers-10.0.0.tgz#d83cc97bfe6d173039b6400890fcfc7d75dfbb8c"
+  integrity sha512-npRPr9BEOgsPF8vk8qwITZ7jSXheH/kM1ZlNuJtEKBpzYvJIFH0D7UCZIQ5XMyZQtJ5yuwG9IKpaXRAgMtrCcA==
   dependencies:
-    "@loaders.gl/3d-tiles" "^4.4.3"
-    "@loaders.gl/gis" "^4.4.3"
-    "@loaders.gl/loader-utils" "^4.4.3"
-    "@loaders.gl/mvt" "^4.4.3"
-    "@loaders.gl/schema" "^4.4.3"
-    "@loaders.gl/terrain" "^4.4.3"
-    "@loaders.gl/tiles" "^4.4.3"
-    "@loaders.gl/wms" "^4.4.3"
-    "@luma.gl/gltf" "^9.4.2"
-    "@luma.gl/shadertools" "^9.4.2"
-    "@math.gl/core" "^4.1.0"
-    "@math.gl/culling" "^4.1.0"
-    "@math.gl/web-mercator" "^4.1.0"
+    "@loaders.gl/core" "~5.0.10"
+    "@loaders.gl/ogc" "~5.0.10"
+    "@loaders.gl/raster" "~5.0.10"
+    "@loaders.gl/tiles" "~5.0.10"
+    "@loaders.gl/tiles-3d" "~5.0.10"
+    "@luma.gl/engine" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
+    "@math.gl/geometry" "~5.0.6"
+    "@math.gl/geospatial" "~5.0.6"
     "@types/geojson" "^7946.0.8"
-    a5-js "^0.10.0"
+    a5-js "^1.0.0"
+    geotiff "^2.1.0"
     h3-js "^4.4.0"
     long "^3.2.0"
+    probe.gl "~5.0.0"
 
-"@deck.gl/google-maps@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/google-maps/-/google-maps-9.4.2.tgz#e734c6a4485681cca5cd04eebd33295a38df5d3e"
-  integrity sha512-ZrRYAbhnDj0cO5MG1kYijk82Szxj8nuW7QlaY0tgOdaC9ASpCMw0CFThSbTVaOYwdGg/d/0u7vukG5UrOhwH+g==
+"@deck.gl/google-maps@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/google-maps/-/google-maps-10.0.0.tgz#18c3229d54fab3ee85141105bef060cbd376547b"
+  integrity sha512-CGSOBrxE5uzqdpAo47bWhDiw2V8C8hnbL6ZChYxHP79IbnPUqaOJ3/RnfmjJbqa3dn03D9Q/UcpC75on47TVkw==
   dependencies:
-    "@luma.gl/webgl" "^9.4.2"
-    "@math.gl/core" "^4.1.0"
+    "@luma.gl/core" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
     "@types/google.maps" "^3.48.6"
 
-"@deck.gl/json@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/json/-/json-9.4.2.tgz#961182707c0ebdc3831253aa518134b9682b6666"
-  integrity sha512-RWXeEJDmz+moRpK8OMIMwqXOVpoJAmK2BKXeIJbAnJES0mLmd1STVTVDDNFEVjhiv4lUlE+zsHEv3bFpJae/ew==
+"@deck.gl/json@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/json/-/json-10.0.0.tgz#64fd615e7ac6abbec581e259083ec2c0cf609520"
+  integrity sha512-VcO3yU6tgeedfiCQBwcwsaJNaxn0qsI5hTiZcHuU7r+3rH3cq9Yz5xYqamte1VpnY70TuuksqjbCIOQAAW3mkw==
   dependencies:
-    jsep "^0.3.0"
+    "@math.gl/sql" "~5.0.6"
 
-"@deck.gl/layers@9.4.2", "@deck.gl/layers@^9.3.1":
+"@deck.gl/layers@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/layers/-/layers-10.0.0.tgz#ab5bb104d88488b3e8c255bcf8cd04f5f3894a76"
+  integrity sha512-ysOOqSXrX0UZ8ed87iRRBr7bsam2f8IKROGBomzh23+Kp6E9z8izXfbNW3pARf79T8T6mQ6MYkZQ5dzEYDJl/Q==
+  dependencies:
+    "@loaders.gl/core" "~5.0.10"
+    "@loaders.gl/images" "~5.0.10"
+    "@luma.gl/graph" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
+    "@math.gl/core" "~5.0.6"
+    "@math.gl/geometry" "~5.0.6"
+    "@math.gl/geospatial" "~5.0.6"
+    "@types/geojson" "^7946.0.16"
+    earcut "^2.2.4"
+
+"@deck.gl/layers@^9.3.1":
   version "9.4.2"
   resolved "https://registry.yarnpkg.com/@deck.gl/layers/-/layers-9.4.2.tgz#db6739d0cecd93b040d014718c31c5be7b683e9c"
   integrity sha512-evWWLM5ASGGkfJpueOY+dPQlZQSIT6c+XhuzCqhFYeeC25nT6wbMQ6zLXdcwTJR7r5LBO5+zWVy+ICVndUi/zA==
@@ -433,40 +464,57 @@
     "@types/geojson" "^7946.0.16"
     earcut "^2.2.4"
 
-"@deck.gl/mapbox@9.4.2", "@deck.gl/mapbox@^9.3.1":
+"@deck.gl/mapbox@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/mapbox/-/mapbox-10.0.0.tgz#c930571b800c76cee85ae7083752c8d3703d03f5"
+  integrity sha512-khFAEvpeoQHVznsuQ8eOuvIjlyWlbEkGC2E5h2nYSXZ9ntf5Vs7vd6ceOQbLjhxVHW/UpYb+mEY9+TIteadwqw==
+  dependencies:
+    "@math.gl/core" "~5.0.6"
+    "@math.gl/geospatial" "~5.0.6"
+
+"@deck.gl/mapbox@^9.3.1":
   version "9.4.2"
   resolved "https://registry.yarnpkg.com/@deck.gl/mapbox/-/mapbox-9.4.2.tgz#a6e069f9db6c29634a6b1a0fc60fb1e5b767df0b"
   integrity sha512-iIpe1wWCMtLyc/6kRkB9m3dmiuULsjqkWlue2X5gASAnb6+bOgj46QRUaBG6rIe7gQ85eLmBFdRswVzqu8Ka2w==
   dependencies:
     "@math.gl/web-mercator" "^4.1.0"
 
-"@deck.gl/maplibre@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/maplibre/-/maplibre-9.4.2.tgz#0c0f279632db3ae847232383cca8a8a256277b44"
-  integrity sha512-hTsW6TlQULUelBAd5PHQJ7qzgPbmLu7fA2DnshxqtCb1xIzdVlF7KEeBVt+NxIhZsHZjg222kveONdqE3ZW2rQ==
-
-"@deck.gl/mesh-layers@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/mesh-layers/-/mesh-layers-9.4.2.tgz#de28aef49b4ffc35bbb7d7caf3cd9a58539b08fb"
-  integrity sha512-wfmEHJNc5F4E3xe3vn2Y5Bu+mL3tNvjOO6DbZ0G1+Tr3j9IOtwf4LAB94QEXzcpd6g33ngk9Jymt239qj3U+cw==
+"@deck.gl/maplibre@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/maplibre/-/maplibre-10.0.0.tgz#6b6e25df2e0fd350fac33898fb9eaf56c35b6f2a"
+  integrity sha512-qnqjiejEtudavjMNZMwDCwBTr6ynlutxBYuBRjna4R2u8QPByCFC9/2C/UZodryw7saz/fO8TXZ78GnZfbo+vg==
   dependencies:
-    "@loaders.gl/gltf" "^4.4.3"
-    "@loaders.gl/schema" "^4.4.3"
-    "@luma.gl/gltf" "^9.4.2"
-    "@luma.gl/shadertools" "^9.4.2"
+    "@math.gl/core" "~5.0.6"
 
-"@deck.gl/react@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/react/-/react-9.4.2.tgz#f2f06176a08fb99b98f1c7a057c140250091b8a1"
-  integrity sha512-rP3tdqH1NGYDUxAvv00yGGXAMBJR0eZyq/wKwJd9BWw7FsaSKquwkE1ZCiuj/+igEl7+qjJ5e95WV2gYEUMmbA==
+"@deck.gl/mesh-layers@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/mesh-layers/-/mesh-layers-10.0.0.tgz#45f6381bcf599d2349859f35cbab74a9b15ff2c8"
+  integrity sha512-KTIgbf7rCQ+kaoQmroJOtezrbITdYTgjyWT0a4ZHElCoBvjB4MkjaRpqIaQ2THnGuFOfwyfIGvLlbsJMIq0qmA==
+  dependencies:
+    "@loaders.gl/core" "~5.0.10"
+    "@loaders.gl/scene" "~5.0.10"
+    "@luma.gl/engine" "~10.0.7"
+    "@luma.gl/graph" "~10.0.7"
+    "@luma.gl/shaders" "~10.0.7"
 
-"@deck.gl/widgets@9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@deck.gl/widgets/-/widgets-9.4.2.tgz#a348825bf66ba5554511bebb324f414d67c66cac"
-  integrity sha512-dzWlndae1tMaghn3NQlgC3qRXgobNZZVcn91PquXr4Q6NwedMh+XYEPCR2RybOFgsZwmX0EbR0L6Xlw/bmvsEA==
+"@deck.gl/react@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/react/-/react-10.0.0.tgz#2521a34cb015493a0200f81634736d850b927fb9"
+  integrity sha512-BODqlZH4kYYZp68ncVgjWcp/9eUYyDxo7JQdk8fQrt+X+R00qRMQZpbLObGdNBC8b8OjXvYnO7ZGTf/sLdwSTg==
+  dependencies:
+    "@vis.gl/react-fiber" "1.0.0-alpha.3"
+    client-only "^0.0.1"
+    its-fine "^2.0.0"
+    react-reconciler "0.33.0"
+
+"@deck.gl/widgets@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@deck.gl/widgets/-/widgets-10.0.0.tgz#8fa90b6531e3f532cceeedf44ab7f480daa67668"
+  integrity sha512-P1HCkwmj5THTQDnStQGHrKT3Jut37pHdIKiS3XebcJHISo4BU83Ln0c9Ag6B+uNgGIJlFT57h+T1s99rpUeOig==
   dependencies:
     "@floating-ui/dom" "^1.7.5"
     preact "^10.17.0"
+    probe.gl "~5.0.0"
 
 "@developmentseed/affine@^0.10.0":
   version "0.10.0"
@@ -993,44 +1041,22 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@loaders.gl/3d-tiles@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/3d-tiles/-/3d-tiles-4.4.4.tgz#3332ebdd94ee63716911a7174a00e1fe4ac9450a"
-  integrity sha512-/hQnsv0N7bZQ/fr7W2F84fkxj+rE7m76HvN3DRiirIMpS2AF9nxVTSQQIxr34AyM7qTFhldqGnWHS2NMcK2e5w==
+"@loaders.gl/archives@5.0.11":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/archives/-/archives-5.0.11.tgz#e6deb7d23e058067240aa120969eae3987db7520"
+  integrity sha512-ynwS8tmDAczCRfgtpZhmNRPMHzjlFz+PqeZpC7ZID/eT7GcD9VubvuIWegtruHqHroMmW6FandIGhGISSIol3w==
   dependencies:
-    "@loaders.gl/compression" "4.4.4"
-    "@loaders.gl/crypto" "4.4.4"
-    "@loaders.gl/draco" "4.4.4"
-    "@loaders.gl/gltf" "4.4.4"
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/math" "4.4.4"
-    "@loaders.gl/tiles" "4.4.4"
-    "@loaders.gl/zip" "4.4.4"
-    "@math.gl/core" "^4.1.0"
-    "@math.gl/culling" "^4.1.0"
-    "@math.gl/geospatial" "^4.1.0"
-    "@probe.gl/log" "^4.1.1"
-    long "^5.2.1"
+    "@loaders.gl/compression" "5.0.11"
+    "@loaders.gl/crypto" "5.0.11"
 
-"@loaders.gl/compression@4.4.4", "@loaders.gl/compression@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/compression/-/compression-4.4.4.tgz#ac98918065c41b6fcdf1c01fe2acaa7402c357db"
-  integrity sha512-8b95xmGzOv5++ehKAXwNgrSuQ6r8twTadgO3UEk8I0rTWchgYVw5klOoGjsATzjWuv4LpvXAiveSeZUs5hBLMQ==
+"@loaders.gl/compression@5.0.11", "@loaders.gl/compression@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/compression/-/compression-5.0.11.tgz#bb153ec17ee3c241dcc00fe213fb81dcbbcf1721"
+  integrity sha512-8zFXlkduRPLyyPqTRdMcfu6LSW8BlfFHo9SKg7IM05Ty0ryQifbUyMAHFFIYvmkBWPXqMUB+wPSXWMa+j5Y1xA==
   dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/worker-utils" "4.4.4"
-    "@types/pako" "^1.0.1"
-    fflate "0.7.4"
-    pako "1.0.11"
-    snappyjs "^0.6.1"
-  optionalDependencies:
-    "@types/brotli" "^1.3.0"
-    brotli "^1.3.2"
-    lz4js "^0.2.0"
-    zstd-codec "^0.1"
+    compress-utils "^0.12.0"
 
-"@loaders.gl/core@^4.4.3", "@loaders.gl/core@~4.4.5":
+"@loaders.gl/core@^4.4.3":
   version "4.4.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/core/-/core-4.4.5.tgz#f7a5ba73cd0ea844773c05985d4f727d35a40b49"
   integrity sha512-hlpE200MinDAyU0kMjEM4yk+0TDxiB9nT+GcwOCrXc7buE0e0YwTn+Ynz2Q85dwDKvJZw3kNHTTBGvQwq9533A==
@@ -1041,44 +1067,30 @@
     "@loaders.gl/worker-utils" "4.4.5"
     "@probe.gl/log" "^4.1.1"
 
-"@loaders.gl/crypto@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/crypto/-/crypto-4.4.4.tgz#3c36922fc67891834b4e976c00506223b5ab02c9"
-  integrity sha512-KTtK2p0i50N1pJ00cAMv7ahF8jLhUu2S6tZoLFlPT3kKFuFgLbeowpw/8pC9sDBKkROCblxszLamLywjo0JXBA==
+"@loaders.gl/core@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/core/-/core-5.0.11.tgz#b0d13d4ee8f04f3b3470d3764c0bee4b22b08a16"
+  integrity sha512-LLjNAyzYyckFH2R2sCnn1uey66xZC8TqbH39yUJkZIDkJTF83B9UJVzm/2y7PmlKNJPcxToz1uLOqKU6HuR4gw==
   dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/worker-utils" "4.4.4"
-    "@types/crypto-js" "^4.0.2"
-
-"@loaders.gl/draco@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/draco/-/draco-4.4.4.tgz#7187ae69b23a55dac660f5c4e464ef70b70f851c"
-  integrity sha512-r34fr0dzdOinANYu5ElnaJdOkk0WkinsiaU/E+MAah37x3CsU+erppDdXdkouGXqvFNbjlS9UMB1Qn5JLj3ZDg==
-  dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/schema-utils" "4.4.4"
-    "@loaders.gl/worker-utils" "4.4.4"
-    draco3d "1.5.7"
-
-"@loaders.gl/draco@4.4.5":
-  version "4.4.5"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/draco/-/draco-4.4.5.tgz#6b7c8fc9611147356d71aae813ebc4f698410e10"
-  integrity sha512-J4DuzoUQNJhjxmErCArF5J1PC0LCMbhPkY/YdkTaDmUwxSQdh1M/VWg85AXKLAxUiwGkhmC8AUUaSyPxTpCUrQ==
-  dependencies:
-    "@loaders.gl/loader-utils" "4.4.5"
-    "@loaders.gl/schema" "4.4.5"
-    "@loaders.gl/schema-utils" "4.4.5"
-    "@loaders.gl/worker-utils" "4.4.5"
-    draco3d "1.5.7"
-
-"@loaders.gl/geoarrow@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/geoarrow/-/geoarrow-4.4.4.tgz#27d2df6200362f53409d12a65dd03a2142c79372"
-  integrity sha512-5IygnXr1J+IBYKA+ZEOytifS4skx/L9Rk6J/OVmNzV5gVsKQtxwA3b69GDPD61dcNAYCegA3Y4wpHO+JEqLzrg==
-  dependencies:
-    "@math.gl/polygon" "^4.1.0"
+    "@math.gl/core" "^5.0.7"
+    "@math.gl/geometry" "^5.0.7"
+    "@math.gl/geospatial" "^5.0.7"
+    "@math.gl/sql" "^5.0.7"
+    "@math.gl/tasks" "^5.0.7"
+    "@types/geojson" "^7946.0.7"
     apache-arrow ">= 17.0.0"
+    probe.gl "^5.0.0"
+    zod "^4.1.12"
+
+"@loaders.gl/crypto@5.0.11":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/crypto/-/crypto-5.0.11.tgz#22265d297c39e20be14e464ce076293fd647e207"
+  integrity sha512-mxnmpdRjZ66n0t9E7AGFv+E/x/qTlI/FqGhp5LRdrVw+JfhKtZmYfEcOGC1qYPRDzr1c0Q1Je4c/UWYNjTiEtQ==
+
+"@loaders.gl/documents@5.0.11":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/documents/-/documents-5.0.11.tgz#b3f918665daf53510875f14b1519fb6ba59b07a9"
+  integrity sha512-exgODyqISITnotplHqYGFuV2Br5UHU98fmZkVOo5k+OGvJXyHnAKzzPyCz0/gPLO9Dl0H06fhljLlgoNZfGFIg==
 
 "@loaders.gl/geoarrow@4.5.5":
   version "4.5.5"
@@ -1088,20 +1100,7 @@
     "@math.gl/polygon" "^4.1.1"
     apache-arrow ">= 17.0.0"
 
-"@loaders.gl/gis@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/gis/-/gis-4.4.4.tgz#168ab5c823a6096abdbb587862f2eab70dcefc0c"
-  integrity sha512-KUonvWVntPhZKx4jjoGezXLp4R1RgS6n4FMLdOYX1fUJZ48fRDQVA28Y/PbqDgBHm/9pJ7Aq3TlOvjbr2KUsVA==
-  dependencies:
-    "@loaders.gl/geoarrow" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/schema-utils" "4.4.4"
-    "@mapbox/vector-tile" "^1.3.1"
-    "@math.gl/polygon" "^4.1.0"
-    pbf "^3.2.1"
-
-"@loaders.gl/gis@4.5.5", "@loaders.gl/gis@^4.4.3":
+"@loaders.gl/gis@4.5.5":
   version "4.5.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/gis/-/gis-4.5.5.tgz#bb33251cd41145d0c6e58f3d16705539f3a5f70c"
   integrity sha512-c5Eqzd2fCPkQvtOUIm5kU244gkzL1VyQlQM7Z6JvalzWDBWZcdVkxl8DQrlLsFnQ51PaV92O8IAmT4bmibE5hA==
@@ -1114,54 +1113,20 @@
     "@math.gl/polygon" "^4.1.1"
     pbf "^3.2.1"
 
-"@loaders.gl/gltf@4.4.4", "@loaders.gl/gltf@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/gltf/-/gltf-4.4.4.tgz#b7b2e61ccea4c6dab2ad963b2eb166b1230c2f7e"
-  integrity sha512-EVslafU3LWjOkuoHH5Oh+sF4WuOdG/ZQf/WwTTzlZsoFhkOFG5Hj1Wmk4kLOY8bYZj7RhspDuDW/GIW45zaEnQ==
+"@loaders.gl/images@5.0.11", "@loaders.gl/images@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/images/-/images-5.0.11.tgz#280d9a8714f46be2d7ad0ea9bf33dcf3ca6d4901"
+  integrity sha512-2mp9irkktZt1bwx0hbC9johrdd+MMVR3OZESAUiEMwt7c1d6XVoAI5JUazcFvK1+zegPhAqH2p6KmYzlv/HHvw==
   dependencies:
-    "@loaders.gl/draco" "4.4.4"
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/textures" "4.4.4"
-    "@math.gl/core" "^4.1.0"
+    "@math.gl/core" "^5.0.7"
+    zod "^4.1.12"
 
-"@loaders.gl/gltf@~4.4.5":
-  version "4.4.5"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/gltf/-/gltf-4.4.5.tgz#cf1c0a8f023bc1af787f5c638b9ae25913cf187c"
-  integrity sha512-YIhgeoDYdRbfXQS+cpRWYbiRiiaajF5UCqpEoFpDEpOpcW6pKC2sfp5vZ1LiUIXu2CVv/HFJaDeLuQjeX5uVlQ==
-  dependencies:
-    "@loaders.gl/draco" "4.4.5"
-    "@loaders.gl/images" "4.4.5"
-    "@loaders.gl/loader-utils" "4.4.5"
-    "@loaders.gl/schema" "4.4.5"
-    "@loaders.gl/textures" "4.4.5"
-    "@math.gl/core" "^4.1.0"
-    meshoptimizer "^1.2.0"
-
-"@loaders.gl/images@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/images/-/images-4.4.4.tgz#ea1dffc1c063db1ee7657c2bdd299da327319385"
-  integrity sha512-pqCfWRR7yEHCnAaWDu1aoD7NILts6mvY+B47lQXJ00Ffm4/cfx35dTZ4GUung/iqdVAbxC7fpGKwTPn3T06x4w==
-  dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-
-"@loaders.gl/images@4.4.5", "@loaders.gl/images@^4.4.3":
+"@loaders.gl/images@^4.4.3":
   version "4.4.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/images/-/images-4.4.5.tgz#2c6a76d7d3b9d2918a327fc01cafa5c9594219a7"
   integrity sha512-7/odHt5n67OVLHelTm1euNNw5gCwycezQI7Wg3NBUg7q3bHWmTPY++Z4uz2egiuzJNY3GLegfg8AI1c3fD64Jw==
   dependencies:
     "@loaders.gl/loader-utils" "4.4.5"
-
-"@loaders.gl/loader-utils@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/loader-utils/-/loader-utils-4.4.4.tgz#309a41cd0fbd695fa91feadd5b3f8c66f8b059df"
-  integrity sha512-+0IizJUB6GvPQjl2xC2V1vpcMPcidZykWy27LFnIIqG1lesxfALnFmRoq9MjbOj2TPcUo7VSBxl8z55qRlX0rQ==
-  dependencies:
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/worker-utils" "4.4.4"
-    "@probe.gl/log" "^4.1.1"
-    "@probe.gl/stats" "^4.1.1"
 
 "@loaders.gl/loader-utils@4.4.5":
   version "4.4.5"
@@ -1173,7 +1138,7 @@
     "@probe.gl/log" "^4.1.1"
     "@probe.gl/stats" "^4.1.1"
 
-"@loaders.gl/loader-utils@4.5.5", "@loaders.gl/loader-utils@^4.4.3":
+"@loaders.gl/loader-utils@4.5.5":
   version "4.5.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/loader-utils/-/loader-utils-4.5.5.tgz#45897442e796589dc41e263030db4cc26c5e03ed"
   integrity sha512-1h7hT3RwOvNCtJGlkk6ilvn4dracXgDiv4S2pDsbeNMQ4MxnnOjM+GqXN3mXSYsKq1xz4g3j1n43TCQ5MjxJsg==
@@ -1183,36 +1148,46 @@
     "@probe.gl/log" "^4.1.1"
     "@probe.gl/stats" "^4.1.1"
 
-"@loaders.gl/math@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/math/-/math-4.4.4.tgz#73728637e429f55051f676ef71b46f9234e2277c"
-  integrity sha512-cKouXGDpQZQRXJIqt/SelsC5XbslhhSSlFof9fXnS17uX9KROq0Wtt70k0kr+PIG8kFgTerrdcGNM3DIqpQ/hQ==
+"@loaders.gl/ogc@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/ogc/-/ogc-5.0.11.tgz#0b3620d2c5487ed287256700edefd491db87e539"
+  integrity sha512-DMjxKDle5kRKMLoRhP4JtZgKvMs3+heeH6dHD0Jq0JGniN1g/Lg72OkmxaTI2rBxMt7PjQHXDhmW0IiS+Mg+EA==
   dependencies:
-    "@math.gl/core" "^4.1.0"
+    "@loaders.gl/documents" "5.0.11"
+    "@loaders.gl/images" "5.0.11"
+    "@loaders.gl/raster" "5.0.11"
+    "@math.gl/geospatial" "^5.0.7"
+    lerc "^4.2.0"
 
-"@loaders.gl/mvt@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/mvt/-/mvt-4.4.4.tgz#e58259f854b73de80b05c3d6387bd8fc9a7419b6"
-  integrity sha512-njxMrrkRnBEWFWACzh1Npmk74QZ/hXxonoJEVQ5jTRIA41Ny4KoqxtCa3w3qphiCDGTbGi0cDeDKTp+9d3s0LQ==
+"@loaders.gl/pointclouds@5.0.11":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/pointclouds/-/pointclouds-5.0.11.tgz#1ba6fc0eb58cfd5fba94f57cd89f11a978871d35"
+  integrity sha512-5jpm2yDgLByMJYsynEsQ0Hfi4VePbOwXyaOcduHXDMZImV9SL1nyb3nCesfZ+ftVm7o7TJcWnIvx3yGem81wdg==
   dependencies:
-    "@loaders.gl/gis" "4.4.4"
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/schema-utils" "4.4.4"
-    "@math.gl/polygon" "^4.1.0"
-    "@probe.gl/stats" "^4.1.1"
-    pbf "^3.2.1"
-
-"@loaders.gl/schema-utils@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/schema-utils/-/schema-utils-4.4.4.tgz#19761f927f5ed1f21906852911e33153b44d304c"
-  integrity sha512-/ykSrQlfn7Lx+kmQNuGzTaywLVy2RoaAZ5YiEXkP9UJ+4lYY2wP5KgUlQGwODDdzNPLFmYzd+FXeE9GEmlXIUg==
-  dependencies:
-    "@loaders.gl/schema" "4.4.4"
-    "@math.gl/types" "^4.1.0"
-    "@types/geojson" "^7946.0.7"
+    "@math.gl/geospatial" "^5.0.7"
     apache-arrow ">= 17.0.0"
+
+"@loaders.gl/raster@5.0.11", "@loaders.gl/raster@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/raster/-/raster-5.0.11.tgz#a0770eabc07fd585ed6ab28e6bd80449f5ead130"
+  integrity sha512-1qE3ss0mY5Q2ryw4QnJXedl3nJI0+Cmj6PWsgTq8OWGwd2xAL2mytfpl6AokxuHXbB6KQX+b9z5j1w4p1r9KCA==
+  dependencies:
+    "@loaders.gl/documents" "5.0.11"
+    "@loaders.gl/images" "5.0.11"
+    "@math.gl/geospatial" "^5.0.7"
+
+"@loaders.gl/scene@5.0.11", "@loaders.gl/scene@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/scene/-/scene-5.0.11.tgz#c3268acd4d4cb3e1604e3347e4b6df78724dee01"
+  integrity sha512-fFK4s3Qk77zTN+KHI2dosNcavSPF3Oy7xdfpApSbEt0zyt7OL7HXLFwsaCETTX+GiiPmoVDs1jRsEj9pCUUJaw==
+  dependencies:
+    "@loaders.gl/documents" "5.0.11"
+    "@loaders.gl/images" "5.0.11"
+    "@math.gl/core" "^5.0.7"
+    "@math.gl/geometry" "^5.0.7"
+    zod "^4.1.12"
+  optionalDependencies:
+    draco3d "1.5.7"
 
 "@loaders.gl/schema-utils@4.4.5":
   version "4.4.5"
@@ -1234,14 +1209,6 @@
     "@types/geojson" "^7946.0.7"
     apache-arrow ">= 17.0.0"
 
-"@loaders.gl/schema@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/schema/-/schema-4.4.4.tgz#63ac8fd683ba361202ce2c9477ab8376f0b64a82"
-  integrity sha512-3spgUoN505V2OprDDzww5nhWfn8Htupcfdr+/lxswAhCbGjwM3RWzA3Zif3dW6ZxOCeSIRJ4GNON78Eiede2dw==
-  dependencies:
-    "@types/geojson" "^7946.0.7"
-    apache-arrow ">= 17.0.0"
-
 "@loaders.gl/schema@4.4.5":
   version "4.4.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/schema/-/schema-4.4.5.tgz#9925fcd0c5b5386bdddc4c55a6d7c667f8f39a18"
@@ -1258,54 +1225,54 @@
     "@types/geojson" "^7946.0.7"
     apache-arrow ">= 17.0.0"
 
-"@loaders.gl/terrain@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/terrain/-/terrain-4.4.4.tgz#52f6695acd75f57a21e8437cb62fcb8535fa8d85"
-  integrity sha512-eGOwBzmI1SVsG5zDvpi5Iw6Np3JdklOOeU/AGAC/vRU/tMqIvYk9qT77mZkR71bKQXkmBEMPRzdv6je9HEFzjg==
+"@loaders.gl/tables@5.0.11":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/tables/-/tables-5.0.11.tgz#527816c445c6f83f039c1e6cae5d28fbb5cae7dd"
+  integrity sha512-olGmzMveGHlQ6XcCTx+16Qo4m7XvABZUGw2DHz7/RzRy5yysTMzQ9CoaLwPZtQJshiFuxdNVKEjv+Af/0S+vuw==
   dependencies:
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@mapbox/martini" "^0.2.0"
+    "@loaders.gl/compression" "5.0.11"
+    "@loaders.gl/documents" "5.0.11"
+    "@math.gl/core" "^5.0.7"
+    "@math.gl/geospatial" "^5.0.7"
+    apache-arrow ">= 17.0.0"
+    probe.gl "^5.0.0"
 
-"@loaders.gl/textures@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/textures/-/textures-4.4.4.tgz#630331b6b9c18e4997581eec46fe0b0b092096d6"
-  integrity sha512-O0CMKZpOY0kH/s6oSPfzVkUeGgiJnlPFpPL2KJFo1NBkJihfnzAisfPrU4FEVFYm6XfbclkB5BC+6mI2DXgRLQ==
+"@loaders.gl/tiles-3d@5.0.11", "@loaders.gl/tiles-3d@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/tiles-3d/-/tiles-3d-5.0.11.tgz#f324ba74d8eda6514acf15988127bb4f8da44761"
+  integrity sha512-dkkWXRrMBjcGroWwz+is/P/BItgLQzXikdfH7TvraC0L/iXo+sT5KFFsMUsJg2ATGSO8fddx82o+c5ihZJ9uGQ==
   dependencies:
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/worker-utils" "4.4.4"
-    "@math.gl/types" "^4.1.0"
-    ktx-parse "^0.7.0"
-    texture-compressor "^1.0.2"
+    "@loaders.gl/archives" "5.0.11"
+    "@loaders.gl/compression" "5.0.11"
+    "@loaders.gl/images" "5.0.11"
+    "@loaders.gl/pointclouds" "5.0.11"
+    "@loaders.gl/scene" "5.0.11"
+    "@math.gl/core" "^5.0.7"
+    "@math.gl/dggs" "^5.0.7"
+    "@math.gl/earth" "^5.0.7"
+    "@math.gl/geometry" "^5.0.7"
+    "@math.gl/geospatial" "^5.0.7"
+    probe.gl "^5.0.0"
+    zod "^4.1.12"
 
-"@loaders.gl/textures@4.4.5", "@loaders.gl/textures@~4.4.5":
-  version "4.4.5"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/textures/-/textures-4.4.5.tgz#6512823bc4b1ce06fa28708ce92bba5e6cfb589d"
-  integrity sha512-zB9xMIKiU3tQN6q5/A6yaXw/DbodA+bqMDTVu7pzk4lw4zcBwWiGtD5LV0QjgtlTj2ZnwV8cCd1rYk9bwiX2Bw==
+"@loaders.gl/tiles@~5.0.10":
+  version "5.0.11"
+  resolved "https://registry.yarnpkg.com/@loaders.gl/tiles/-/tiles-5.0.11.tgz#21a773c86d3cd19bef8191dd1aa5199c8f035980"
+  integrity sha512-Yd/gUZUxYZVglvIqvZXrl6/N/uCnwMOcilCtLMRBC3AqEIP3GDfKXaPoWpWfuHuamlaHi0LBRmZMcfHhWVwcIQ==
   dependencies:
-    "@loaders.gl/images" "4.4.5"
-    "@loaders.gl/loader-utils" "4.4.5"
-    "@loaders.gl/schema" "4.4.5"
-    "@loaders.gl/worker-utils" "4.4.5"
-    "@math.gl/types" "^4.1.0"
-    ktx-parse "^0.7.0"
-    texture-compressor "^1.0.2"
-
-"@loaders.gl/tiles@4.4.4", "@loaders.gl/tiles@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/tiles/-/tiles-4.4.4.tgz#c16aafa8a10846bab50cc42b19509bd794305531"
-  integrity sha512-2dspQParviZmDNi1naH6xi9SmUHkEp4ADt5CEOGVIx/pFsmKG7cAtVvvpWGZ1c4pGSUvCWPjlv/QcA79p7EMGQ==
-  dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/math" "4.4.4"
-    "@math.gl/core" "^4.1.0"
-    "@math.gl/culling" "^4.1.0"
-    "@math.gl/geospatial" "^4.1.0"
-    "@math.gl/web-mercator" "^4.1.0"
-    "@probe.gl/stats" "^4.1.1"
+    "@loaders.gl/compression" "5.0.11"
+    "@loaders.gl/images" "5.0.11"
+    "@loaders.gl/tables" "5.0.11"
+    "@loaders.gl/tiles-3d" "5.0.11"
+    "@maplibre/mlt" "^1.5.0"
+    "@math.gl/core" "^5.0.7"
+    "@math.gl/geometry" "^5.0.7"
+    "@math.gl/geospatial" "^5.0.7"
+    apache-arrow "^21.2.0"
+    pbf "^3.2.1"
+    pmtiles "^4.5.0"
+    probe.gl "^5.0.0"
+    zod "^4.1.12"
 
 "@loaders.gl/wkt@^4.5.4":
   version "4.5.5"
@@ -1316,23 +1283,6 @@
     "@loaders.gl/loader-utils" "4.5.5"
     "@loaders.gl/schema" "4.5.5"
 
-"@loaders.gl/wms@^4.4.3":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/wms/-/wms-4.4.4.tgz#087b37f030a5fa826e5ccc1fba9d75c4bf947aef"
-  integrity sha512-D42D69IUAXRkgDfIzobKmiaQA9ktsAzKKBE2bWSwfze+5upsTUycmBMV95qeqFl5AEXtxU92EJByA4MCvDnkpw==
-  dependencies:
-    "@loaders.gl/images" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    "@loaders.gl/xml" "4.4.4"
-    "@turf/rewind" "^5.1.5"
-    deep-strict-equal "^0.2.0"
-
-"@loaders.gl/worker-utils@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/worker-utils/-/worker-utils-4.4.4.tgz#8cd2b7f8961c3f3373d1852e4027593280ac5952"
-  integrity sha512-UNQCwK7tHd7Qh0K7e6Flvac8qd14SoAgaN8SOjggd5ngYqwytOQiAo5uEuhRN+r7+EqdwU+qwcpRtjYByT+RqA==
-
 "@loaders.gl/worker-utils@4.4.5":
   version "4.4.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/worker-utils/-/worker-utils-4.4.5.tgz#abdd8954662090c61343de7c07047987595a2b69"
@@ -1342,26 +1292,6 @@
   version "4.5.5"
   resolved "https://registry.yarnpkg.com/@loaders.gl/worker-utils/-/worker-utils-4.5.5.tgz#9d334728767def5aff7b4eaa976b33997cf9045f"
   integrity sha512-IhVpLnscy8qb96KP5MTaqK5I/5Pgofw8H5+Zszo2/hl9K1OM0nKOYaYUybe9lasEQQLNwwtSWBe8PU48RZOFUA==
-
-"@loaders.gl/xml@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/xml/-/xml-4.4.4.tgz#949f5aa0047c4c34d4fc451fdf03a7d139cf4e09"
-  integrity sha512-/EtNcjISCeTO3VBwkkz5j68fmaBBaXfaTakP+urg0GdBBGEflZwbmBNa9eJP6ObZNR1EQRHyylzjcjIFaOCJmA==
-  dependencies:
-    "@loaders.gl/loader-utils" "4.4.4"
-    "@loaders.gl/schema" "4.4.4"
-    fast-xml-parser "^5.3.6"
-
-"@loaders.gl/zip@4.4.4":
-  version "4.4.4"
-  resolved "https://registry.yarnpkg.com/@loaders.gl/zip/-/zip-4.4.4.tgz#e83be92a187fdddec15c56f278480ed254fe9e44"
-  integrity sha512-XzHx8/sfvn8tgfuHOXV8xyyuOMiA0STP5KUvkXD6ntiE37AtShNyseSvjLn2GF3vpuTUuWJ8wgKU6O3+H89s8A==
-  dependencies:
-    "@loaders.gl/compression" "4.4.4"
-    "@loaders.gl/crypto" "4.4.4"
-    "@loaders.gl/loader-utils" "4.4.4"
-    jszip "^3.1.5"
-    md5 "^2.3.0"
 
 "@luma.gl/core@^9.4.2":
   version "9.4.2"
@@ -1374,6 +1304,17 @@
     "@probe.gl/stats" "^4.1.1"
     "@types/offscreencanvas" "^2019.7.3"
 
+"@luma.gl/core@~10.0.7":
+  version "10.0.7"
+  resolved "https://registry.yarnpkg.com/@luma.gl/core/-/core-10.0.7.tgz#2c923343cf5629bc76ad4af16238f3fc790b92b6"
+  integrity sha512-0OBZ5awUfuueRPQb9PfS1WlVr6udcCx7IUWAWgc/Ih9idjd1Ormm73JN9pdCS1F26G9GbRnV4heKw4+aaU3K6g==
+  dependencies:
+    "@luma.gl/shaders" "10.0.7"
+    "@math.gl/core" "^5.0.6"
+    "@types/offscreencanvas" "^2019.7.3"
+    "@webgpu/types" "^0.1.69"
+    probe.gl "^5.0.0"
+
 "@luma.gl/engine@^9.4.2":
   version "9.4.2"
   resolved "https://registry.yarnpkg.com/@luma.gl/engine/-/engine-9.4.2.tgz#083a1257f5e4336f014a8c0957fe307412305189"
@@ -1384,15 +1325,16 @@
     "@probe.gl/log" "^4.1.1"
     "@probe.gl/stats" "^4.1.1"
 
-"@luma.gl/gltf@^9.4.2":
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/@luma.gl/gltf/-/gltf-9.4.2.tgz#1ef5cf31091bc650ba2e1c5c6675b21184c8051c"
-  integrity sha512-086JqT2piej2S0+P2cvMbB0Chlzz/siXm5Pydv7BcVX2yX+TCJuSowU3zl/6yDE6z6zcVcnuWoiHbvUj9EO2FQ==
+"@luma.gl/engine@~10.0.7":
+  version "10.0.7"
+  resolved "https://registry.yarnpkg.com/@luma.gl/engine/-/engine-10.0.7.tgz#f44851b98042c20aae055d042df1d74d7a50ae89"
+  integrity sha512-qqYajDGRBhoJgjNI1TtHr113rWHlgl7fV0vSaLjs11IAZRRAbhB77cm8srlJovxTchnRO8KkEyBBKmmfZ3wtaQ==
   dependencies:
-    "@loaders.gl/core" "~4.4.5"
-    "@loaders.gl/gltf" "~4.4.5"
-    "@loaders.gl/textures" "~4.4.5"
-    "@math.gl/core" "^4.1.0"
+    "@luma.gl/graph" "10.0.7"
+    "@mapbox/tiny-sdf" "^2.0.7"
+    "@math.gl/core" "^5.0.6"
+    "@math.gl/geometry" "^5.0.6"
+    probe.gl "^5.0.0"
 
 "@luma.gl/gpgpu@^9.4.2":
   version "9.4.2"
@@ -1403,6 +1345,24 @@
     "@math.gl/types" "^4.1.0"
     "@probe.gl/log" "^4.0.8"
     "@probe.gl/stats" "^4.0.8"
+
+"@luma.gl/graph@10.0.7", "@luma.gl/graph@~10.0.7":
+  version "10.0.7"
+  resolved "https://registry.yarnpkg.com/@luma.gl/graph/-/graph-10.0.7.tgz#8b16257d598ad1eebcd8810a31e30202606a0535"
+  integrity sha512-P8RYQvE0+BTLUdBuzHbHzAwAZAYaP5Vs9PTvdbnxhXyTmOXe//cDAXUX1OR+LXXH7rJTpzvYIPrYKbFqiW5lAg==
+  dependencies:
+    "@math.gl/core" "^5.0.6"
+    "@math.gl/geometry" "^5.0.6"
+    "@math.gl/geospatial" "^5.0.6"
+    "@math.gl/sql" "^5.0.6"
+    probe.gl "^5.0.0"
+
+"@luma.gl/shaders@10.0.7", "@luma.gl/shaders@~10.0.7":
+  version "10.0.7"
+  resolved "https://registry.yarnpkg.com/@luma.gl/shaders/-/shaders-10.0.7.tgz#1a69cd85e1018ddd23d07e8658e89c5416f93f19"
+  integrity sha512-21TP8MMR9eG5iBmOSQx7MuyqGudK0OzyGRXmZR5HSg/x/+eLxXhZsC5bu2RkQgs5mjTgLPIBq9d7E/Y7O1zcoA==
+  dependencies:
+    "@math.gl/core" "^5.0.6"
 
 "@luma.gl/shadertools@^9.4.2":
   version "9.4.2"
@@ -1425,7 +1385,7 @@
   resolved "https://registry.yarnpkg.com/@mapbox/jsonlint-lines-primitives/-/jsonlint-lines-primitives-2.0.3.tgz#7d7b0b971fbaf6d60953272db4df03020d3fb004"
   integrity sha512-0SElaV0uMxEnxzBhhX9WTuPyUeMsAN/SS0i16tjuba4/mio63MG9khjC1a0JAiPGXAwvwm4UfHJURCN7nyudQg==
 
-"@mapbox/martini@^0.2.0":
+"@mapbox/martini@0.2.0":
   version "0.2.0"
   resolved "https://registry.yarnpkg.com/@mapbox/martini/-/martini-0.2.0.tgz#1af70211fbe994abf26e37f1388ca69c02cd43b4"
   integrity sha512-7hFhtkb0KTLEls+TRw/rWayq5EeHtTaErgm/NskVoXmtgAQu/9D299aeyj6mzAR/6XUnYRp2lU+4IcrYRFjVsQ==
@@ -1440,7 +1400,7 @@
   resolved "https://registry.yarnpkg.com/@mapbox/point-geometry/-/point-geometry-0.1.0.tgz#8a83f9335c7860effa2eeeca254332aa0aeed8f2"
   integrity sha512-6j56HdLTwWGO0fJPlrZtdU/B13q8Uwmo18Ck2GnGgN9PCFyKTZ3UbXeEdRFh18i9XQ92eH2VdtpJHpBD3aripQ==
 
-"@mapbox/tiny-sdf@^2.0.5", "@mapbox/tiny-sdf@^2.3.0":
+"@mapbox/tiny-sdf@^2.0.5", "@mapbox/tiny-sdf@^2.0.7", "@mapbox/tiny-sdf@^2.3.0":
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/@mapbox/tiny-sdf/-/tiny-sdf-2.3.0.tgz#d924ab814606bb2882ca18f320e139dbf3a7d33f"
   integrity sha512-gBvcNDBBB66bgQYvnaJ6Jk+VCaMmVq5+IZR2kWPisT88Z8s0kBQt6hfVi8QgRW8Vpg0UWZzBA4ZSyzHHC+VeRA==
@@ -1509,6 +1469,13 @@
   dependencies:
     "@mapbox/point-geometry" "^1.1.0"
 
+"@maplibre/mlt@^1.5.0":
+  version "1.6.1"
+  resolved "https://registry.yarnpkg.com/@maplibre/mlt/-/mlt-1.6.1.tgz#97b7935da98cbffa326f6d38956ef17442cb5087"
+  integrity sha512-694WeDCy2pqlrbgY6wjNLz+IUzkgOUi/2xfDhoXWXTMciiSPBS+Q7g/KNZpNwg1pJlJe12dMQ9IWMHiPugRb8g==
+  dependencies:
+    "@mapbox/point-geometry" "^1.1.0"
+
 "@maplibre/vt-pbf@^4.3.3":
   version "4.3.3"
   resolved "https://registry.yarnpkg.com/@maplibre/vt-pbf/-/vt-pbf-4.3.3.tgz#141f7cef627284eb1c953d872dfeac7a27f3484e"
@@ -1532,6 +1499,13 @@
   dependencies:
     "@math.gl/types" "4.1.1"
 
+"@math.gl/core@5.0.7", "@math.gl/core@^5.0.6", "@math.gl/core@^5.0.7", "@math.gl/core@~5.0.6":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/core/-/core-5.0.7.tgz#62d6cd8b76f02cf7abdc47c57f613351c43c8661"
+  integrity sha512-Rbtek5win1CiE1LofI1NxkWwfYw67si7Eql5TLFnJRBZf94m+KWiI1XJo3JtwXu+Vo5v8nVrvUku/kfi9sCLlA==
+  dependencies:
+    "@math.gl/tasks" "5.0.7"
+
 "@math.gl/culling@^4.1.0":
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/@math.gl/culling/-/culling-4.1.0.tgz#efab3137c2964a8a307aa54345481100f0b603ab"
@@ -1540,13 +1514,46 @@
     "@math.gl/core" "4.1.0"
     "@math.gl/types" "4.1.0"
 
-"@math.gl/geospatial@^4.1.0":
-  version "4.1.0"
-  resolved "https://registry.yarnpkg.com/@math.gl/geospatial/-/geospatial-4.1.0.tgz#be7c73842f7744b270a7cdb578edf76859d7d153"
-  integrity sha512-BzsUhpVvnmleyYF6qdqJIip6FtIzJmnWuPTGhlBuPzh7VBHLonCFSPtQpbkRuoyAlbSyaGXcVt6p6lm9eK2vtg==
+"@math.gl/dggs@^5.0.7":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/dggs/-/dggs-5.0.7.tgz#a6615f9718a8d68237f6e5eba1275f98c90d7eba"
+  integrity sha512-GK/ZRLy9W4KowHAMRGrw9FDDcOuSaYubY7ENIiLpnyoNMHozo2JDrwqU+icqTTwMYwfUw3pNutz/JAdiNGpJJg==
   dependencies:
-    "@math.gl/core" "4.1.0"
-    "@math.gl/types" "4.1.0"
+    "@math.gl/core" "5.0.7"
+    a5-js "^0.10.0"
+    h3-js "^4.5.0"
+    open-location-code "^1.0.3"
+
+"@math.gl/earth@^5.0.7", "@math.gl/earth@~5.0.6":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/earth/-/earth-5.0.7.tgz#46fa6c7995526d9645a6465316446a4683df8616"
+  integrity sha512-5BsRPBk3X0orzcete5O0r5HlQRtMXnpOzLvjHLVtkxpXfIH0IsmwDf4BAmTUh8nDf7CAEicm/uvdGMtcy/JKNA==
+  dependencies:
+    "@math.gl/core" "5.0.7"
+    astronomy-engine "2.1.19"
+
+"@math.gl/geometry@5.0.7", "@math.gl/geometry@^5.0.6", "@math.gl/geometry@^5.0.7", "@math.gl/geometry@~5.0.6":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/geometry/-/geometry-5.0.7.tgz#0491b1e097b8c4bf5ea336db94b699aab907a74b"
+  integrity sha512-fT+ju6JiMPoRCHKRRrhBFiOr7ghS9hDiRZV9zzasyEf0pXoOo9SPLN5wyIGMzgLpG1XNrZlOnkv/0icbc8XI4g==
+  dependencies:
+    "@math.gl/core" "5.0.7"
+    cdt2d "1.0.0"
+    robust-predicates "^3.0.2"
+    splaytree "^3.1.0"
+
+"@math.gl/geospatial@^5.0.6", "@math.gl/geospatial@^5.0.7", "@math.gl/geospatial@~5.0.6":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/geospatial/-/geospatial-5.0.7.tgz#c0104a5a7011ceb106de2f48f74209f6eb37af64"
+  integrity sha512-+tk1SVTMxJUZfirfWSOVT0tk5wxSm6Su/rbhJFd/9SD/HPtTtneSt6HEq7euLUWHAD5ykOyG6yQ7WByEDssunQ==
+  dependencies:
+    "@mapbox/martini" "0.2.0"
+    "@math.gl/core" "5.0.7"
+    "@math.gl/geometry" "5.0.7"
+    "@math.gl/sql" "5.0.7"
+    "@math.gl/tasks" "5.0.7"
+    cdt2d "1.0.0"
+    robust-predicates "^3.0.2"
 
 "@math.gl/polygon@^4.0.0", "@math.gl/polygon@^4.1.0":
   version "4.1.0"
@@ -1562,10 +1569,24 @@
   dependencies:
     "@math.gl/core" "4.1.1"
 
+"@math.gl/sql@5.0.7", "@math.gl/sql@^5.0.6", "@math.gl/sql@^5.0.7", "@math.gl/sql@~5.0.6":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/sql/-/sql-5.0.7.tgz#94a5c2e252b5da04817b2a5d4ab446d86713e645"
+  integrity sha512-9v86xBoeqz/NwenQj554hODrA3Km4z8xWluvjwMAv3zb5/rgNGV5aHIoxJlrKzPsp6HYo1XnVQjOEuAQQvL+yw==
+  dependencies:
+    "@math.gl/core" "5.0.7"
+    "@math.gl/geometry" "5.0.7"
+    "@math.gl/tasks" "5.0.7"
+
 "@math.gl/sun@^4.1.0":
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/@math.gl/sun/-/sun-4.1.0.tgz#f08f6de402169734af41cc982a5efa44c792deef"
   integrity sha512-i3q6OCBLSZ5wgZVhXg+X7gsjY/TUtuFW/2KBiq/U1ypLso3S4sEykoU/MGjxUv1xiiGtr+v8TeMbO1OBIh/HmA==
+
+"@math.gl/tasks@5.0.7", "@math.gl/tasks@^5.0.7":
+  version "5.0.7"
+  resolved "https://registry.yarnpkg.com/@math.gl/tasks/-/tasks-5.0.7.tgz#54a04fb6cd8f5b4a52234ad617bcc4c327940b88"
+  integrity sha512-Bbc5lB4RT6zaHVRy0W3hG4Fw0CuZEeo18CHA/6jSdK/DfcFPuesUmfwDDhyDlyGy7GZpP3hWn1Y6fi35ps3R0A==
 
 "@math.gl/types@4.1.0", "@math.gl/types@^4.1.0":
   version "4.1.0"
@@ -1627,11 +1648,6 @@
   resolved "https://registry.yarnpkg.com/@microsoft/tsdoc/-/tsdoc-0.17.1.tgz#b8bb5062280827c4a54443297701a3e70dc1018d"
   integrity sha512-VHyYyyoH63jFoO3shpw9Zfijk5v/9p/VrClW35z0/q6ooK7sSmxpzOkS4iZPxs3vO4XtBW4H38HRAKkAMIK7DA==
 
-"@nodable/entities@^3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@nodable/entities/-/entities-3.1.0.tgz#2ab366e0e607fdef8d65c5d84c58d191812bbd4b"
-  integrity sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==
-
 "@oxc-project/types@0.161.0", "@oxc-project/types@=0.161.0":
   version "0.161.0"
   resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.161.0.tgz#e6a414e12156980c212f1c5cd206a249ee166f48"
@@ -1641,6 +1657,11 @@
   version "1.12.0"
   resolved "https://registry.yarnpkg.com/@pandacss/is-valid-prop/-/is-valid-prop-1.12.0.tgz#31f7bfff74914d73cd3c433f785b2700f086e752"
   integrity sha512-P7tXdSwpJz9sTqQTtuC6V7lyaEGEc1M42JxRbn5MSdpIzjQzIXOS45aVBDYQuX7ADiMjGvkwRP1bJsnJZGPnkQ==
+
+"@petamoriken/float16@^3.4.7":
+  version "3.9.3"
+  resolved "https://registry.yarnpkg.com/@petamoriken/float16/-/float16-3.9.3.tgz#84acef4816db7e4c2fe1c4e8cf902bcbc0440ac3"
+  integrity sha512-8awtpHXCx/bNpFt4mt2xdkgtgVvKqty8VbjHI/WWWQuEw+KLzFot3f4+LkQY9YmOtq7A5GdOnqoIC8Pdygjk2g==
 
 "@polka/url@^1.0.0-next.24":
   version "1.0.0-next.29"
@@ -2176,21 +2197,6 @@
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/boolean-clockwise@^5.1.5":
-  version "5.1.5"
-  resolved "https://registry.yarnpkg.com/@turf/boolean-clockwise/-/boolean-clockwise-5.1.5.tgz#3302b7dac62c5e291a0789e29af7283387fa9deb"
-  integrity sha512-FqbmEEOJ4rU4/2t7FKx0HUWmjFEVqR+NJrFP7ymGSjja2SQ7Q91nnBihGuT+yuHHl6ElMjQ3ttsB/eTmyCycxA==
-  dependencies:
-    "@turf/helpers" "^5.1.5"
-    "@turf/invariant" "^5.1.5"
-
-"@turf/clone@^5.1.5":
-  version "5.1.5"
-  resolved "https://registry.yarnpkg.com/@turf/clone/-/clone-5.1.5.tgz#253e8d35477181976e33adfab50a0f02a7f0e367"
-  integrity sha512-//pITsQ8xUdcQ9pVb4JqXiSqG4dos5Q9N4sYFoWghX21tfOV2dhc5TGqYOhnHrQS7RiKQL1vQ48kIK34gQ5oRg==
-  dependencies:
-    "@turf/helpers" "^5.1.5"
-
 "@turf/helpers@7.5.1":
   version "7.5.1"
   resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-7.5.1.tgz#a6474e6160c666c36ef4f45bc3b7e8b52713bc7c"
@@ -2198,18 +2204,6 @@
   dependencies:
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
-
-"@turf/helpers@^5.1.5":
-  version "5.1.5"
-  resolved "https://registry.yarnpkg.com/@turf/helpers/-/helpers-5.1.5.tgz#153405227ab933d004a5bb9641a9ed999fcbe0cf"
-  integrity sha512-/lF+JR+qNDHZ8bF9d+Cp58nxtZWJ3sqFe6n3u3Vpj+/0cqkjk4nXKYBSY0azm+GIYB5mWKxUXvuP/m0ZnKj1bw==
-
-"@turf/invariant@^5.1.5":
-  version "5.2.0"
-  resolved "https://registry.yarnpkg.com/@turf/invariant/-/invariant-5.2.0.tgz#f0150ff7290b38577b73d088b7932c1ee0aa90a7"
-  integrity sha512-28RCBGvCYsajVkw2EydpzLdcYyhSA77LovuOvgCJplJWaNVyJYH6BOR3HR9w50MEkPqb/Vc/jdo6I6ermlRtQA==
-  dependencies:
-    "@turf/helpers" "^5.1.5"
 
 "@turf/meta@7.5.1":
   version "7.5.1"
@@ -2220,35 +2214,10 @@
     "@types/geojson" "^7946.0.10"
     tslib "^2.8.1"
 
-"@turf/meta@^5.1.5":
-  version "5.2.0"
-  resolved "https://registry.yarnpkg.com/@turf/meta/-/meta-5.2.0.tgz#3b1ad485ee0c3b0b1775132a32c384d53e4ba53d"
-  integrity sha512-ZjQ3Ii62X9FjnK4hhdsbT+64AYRpaI8XMBMcyftEOGSmPMUVnkbvuv3C9geuElAXfQU7Zk1oWGOcrGOD9zr78Q==
-  dependencies:
-    "@turf/helpers" "^5.1.5"
-
-"@turf/rewind@^5.1.5":
-  version "5.1.5"
-  resolved "https://registry.yarnpkg.com/@turf/rewind/-/rewind-5.1.5.tgz#9ea3db4a68b73c1fd1dd11f57631b143cfefa1c9"
-  integrity sha512-Gdem7JXNu+G4hMllQHXRFRihJl3+pNl7qY+l4qhQFxq+hiU1cQoVFnyoleIqWKIrdK/i2YubaSwc3SCM7N5mMw==
-  dependencies:
-    "@turf/boolean-clockwise" "^5.1.5"
-    "@turf/clone" "^5.1.5"
-    "@turf/helpers" "^5.1.5"
-    "@turf/invariant" "^5.1.5"
-    "@turf/meta" "^5.1.5"
-
 "@types/argparse@1.0.38":
   version "1.0.38"
   resolved "https://registry.yarnpkg.com/@types/argparse/-/argparse-1.0.38.tgz#a81fd8606d481f873a3800c6ebae4f1d768a56a9"
   integrity sha512-ebDJ9b0e702Yr7pWgB0jzm+CX4Srzz8RcXtLJDJB+BSccqMa36uyH/zUsSYao5+BD1ytv3k3rPYCq4mAE1hsXA==
-
-"@types/brotli@^1.3.0":
-  version "1.3.5"
-  resolved "https://registry.yarnpkg.com/@types/brotli/-/brotli-1.3.5.tgz#5e93413dc9f60634d128ba7b0aeb33ed0afcedfb"
-  integrity sha512-9xoNr+bcxT236/7ZgcWw/6Pb2RRetE13p4bFy1xYSckKwyOiRfmInay8baUWZgH7/284Wl6IPe7+nOI9+OQg/A==
-  dependencies:
-    "@types/node" "*"
 
 "@types/chai@^5.2.2":
   version "5.2.3"
@@ -2267,11 +2236,6 @@
   version "5.0.4"
   resolved "https://registry.yarnpkg.com/@types/command-line-usage/-/command-line-usage-5.0.4.tgz#374e4c62d78fbc5a670a0f36da10235af879a0d5"
   integrity sha512-BwR5KP3Es/CSht0xqBcUXS3qCAUVXwpRKsV2+arxeb65atasuXG9LykC9Ab10Cw3s2raH92ZqOeILaQbsB2ACg==
-
-"@types/crypto-js@^4.0.2":
-  version "4.2.2"
-  resolved "https://registry.yarnpkg.com/@types/crypto-js/-/crypto-js-4.2.2.tgz#771c4a768d94eb5922cc202a3009558204df0cea"
-  integrity sha512-sDOLlVbHhXpAUAL0YHDUUwDZf3iN4Bwi4W6a0W0b+QcAezUbRtH4FVb+9J4h+XFPW7l/gQ9F8qC7P+Ec4k8QVQ==
 
 "@types/d3-array@^3.0.2":
   version "3.2.2"
@@ -2353,13 +2317,6 @@
   resolved "https://registry.yarnpkg.com/@types/ms/-/ms-2.1.0.tgz#052aa67a48eccc4309d7f0191b7e41434b90bb78"
   integrity sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==
 
-"@types/node@*":
-  version "26.1.2"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.1.2.tgz#da79708f1f9c6294f4cdec8f455a3032b028808a"
-  integrity sha512-Vu4a5UFA9rIIFJ7rB/Vaafh9lrCQszopTCx6KjFboXTGQbPNasehVR5TEiithSDGyd1DEiUByggTZsg8jukeIg==
-  dependencies:
-    undici-types "~8.3.0"
-
 "@types/node@^20.13.0":
   version "20.19.43"
   resolved "https://registry.yarnpkg.com/@types/node/-/node-20.19.43.tgz#fcecf580ba42a0db55cf404c372c97973c376c97"
@@ -2379,11 +2336,6 @@
   resolved "https://registry.yarnpkg.com/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz#90267db13f64d6e9ccb5ae3eac92786a7c77a516"
   integrity sha512-ieXiYmgSRXUDeOntE1InxjWyvEelZGP63M+cGuquuRLuIKKT1osnkXjxev9B7d1nXSug5vpunx+gNlbVxMlC9A==
 
-"@types/pako@^1.0.1":
-  version "1.0.7"
-  resolved "https://registry.yarnpkg.com/@types/pako/-/pako-1.0.7.tgz#aa0e4af9855d81153a29ff84cc44cce25298eda9"
-  integrity sha512-YBtzT2ztNF6R/9+UXj2wTGFnC9NklAnASt3sC0h2m1bbH7G6FyBIkt4AN8ThZpNfxUo1b2iMVO0UawiJymEt8A==
-
 "@types/parse-json@^4.0.0":
   version "4.0.2"
   resolved "https://registry.yarnpkg.com/@types/parse-json/-/parse-json-4.0.2.tgz#5950e50960793055845e956c427fc2b0d70c5239"
@@ -2393,6 +2345,11 @@
   version "19.3.0"
   resolved "https://registry.yarnpkg.com/@types/react-dom/-/react-dom-19.3.0.tgz#90294a9266efd928a5266f2110d60d5dba5015d2"
   integrity sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==
+
+"@types/react-reconciler@^0.28.9":
+  version "0.28.9"
+  resolved "https://registry.yarnpkg.com/@types/react-reconciler/-/react-reconciler-0.28.9.tgz#d24b4864c384e770c83275b3fe73fba00269c83b"
+  integrity sha512-HHM3nxyUZ3zAylX8ZEyrDNd2XZOnQ0D5XfunJF5FLQnZbHHYq4UWvW1QfelQNXv1ICNkwYhfxjwfnqivYB6bFg==
 
 "@types/react@^19.2.14":
   version "19.3.3"
@@ -2522,6 +2479,14 @@
   resolved "https://registry.yarnpkg.com/@ungap/structured-clone/-/structured-clone-1.3.3.tgz#094041e1a4cb1987f038335421281ac8be390bcc"
   integrity sha512-60YRaenCQcVjYEKOcG824+DRGGIQ3VKErcBoAEDJZz5bKIs2ZG+X/H9Nk+Q6EVkwJk5QNApxbrc5QtBSwtrXAg==
 
+"@vis.gl/react-fiber@1.0.0-alpha.3":
+  version "1.0.0-alpha.3"
+  resolved "https://registry.yarnpkg.com/@vis.gl/react-fiber/-/react-fiber-1.0.0-alpha.3.tgz#8aa39129ae119fb04744ec1cbe62e526dd1466a1"
+  integrity sha512-8OVJJWsRHLD53zI8pcajTRNvzKKcH5J9KugBi/GEH/ATcvaNc1NarqgtKGsLHV9WrWtzlrVSXKd7FBgjkCiIhA==
+  dependencies:
+    client-only "^0.0.1"
+    use-sync-external-store "^1.4.0"
+
 "@vis.gl/react-mapbox@8.1.3":
   version "8.1.3"
   resolved "https://registry.yarnpkg.com/@vis.gl/react-mapbox/-/react-mapbox-8.1.3.tgz#81f6b530d84394f7672aefe803087675ae7105fb"
@@ -2644,6 +2609,11 @@
     "@volar/language-core" "2.4.28"
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
+
+"@webgpu/types@^0.1.69":
+  version "0.1.74"
+  resolved "https://registry.yarnpkg.com/@webgpu/types/-/types-0.1.74.tgz#e0e0417074a90da1929c7bf710d6bb970aa91b13"
+  integrity sha512-lgiI4hbuLcI9unnm2cL/tvCaQU45dp0xcLWJh5uB/9MBGvIA4F8XIk7nSiBeg+K4xWGYwgZKn80LmERI5CxoTA==
 
 "@zag-js/accordion@1.47.0":
   version "1.47.0"
@@ -3452,6 +3422,11 @@ a5-js@^0.10.0:
   resolved "https://registry.yarnpkg.com/a5-js/-/a5-js-0.10.0.tgz#d164d9f567e6f980aa1ba8d2afbdbde51ebd27d0"
   integrity sha512-DB0OG4SHbaDK6ML4LTsNaxpxdXxtIynpRDKdSAm5q6s7r+AI81+PwjEaA+q0jKZ0bOpCOAiVe/81vodvBoEVZA==
 
+a5-js@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/a5-js/-/a5-js-1.0.0.tgz#9a0981b6dd8ea7a91cc8ee0b613cf22d40c04f11"
+  integrity sha512-32CLrp3WpIkETZVVLuBB0zHK1eICxQkKtgUN433F/0MfgEnr3BqIoFXshmthoL+ECwNrUHfL3JG/0tpM7h6awQ==
+
 acorn-jsx@^5.3.2:
   version "5.3.2"
   resolved "https://registry.yarnpkg.com/acorn-jsx/-/acorn-jsx-5.3.2.tgz#7ed5bb55908b3b2f1bc55c6af1653bada7f07937"
@@ -3511,12 +3486,7 @@ ansi-styles@^4.1.0:
   dependencies:
     color-convert "^2.0.1"
 
-anynum@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/anynum/-/anynum-1.0.1.tgz#2aac00e08dfad3726c1d462e60dbc2f831659a44"
-  integrity sha512-N6//FLET/tXYNM/F6ABca1oH6fWB+KlTt909Le28WMDBk8oaT4vY17DCrwg2MvmuqUKt3Ni4N5dGJ/EoBgcO6A==
-
-"apache-arrow@>= 17.0.0", apache-arrow@^21.1.0:
+"apache-arrow@>= 17.0.0", apache-arrow@^21.1.0, apache-arrow@^21.2.0:
   version "21.2.0"
   resolved "https://registry.yarnpkg.com/apache-arrow/-/apache-arrow-21.2.0.tgz#3adc16eb816202687782065836cda6092ff7db51"
   integrity sha512-Hxe6Agq26gQOM954qpzYSllJBPJl+e16U5CkfuMUhLrNba+5nKkttIVlflaovN6oaTratqMGAO8H5u/aNhmHWQ==
@@ -3541,17 +3511,17 @@ apache-arrow@^17.0.0:
     json-bignum "^0.0.3"
     tslib "^2.6.2"
 
-argparse@^1.0.10, argparse@~1.0.9:
+argparse@^2.0.1:
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/argparse/-/argparse-2.0.1.tgz#246f50f3ca78a3240f6c997e8a9bd1eac49e4b38"
+  integrity sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==
+
+argparse@~1.0.9:
   version "1.0.10"
   resolved "https://registry.yarnpkg.com/argparse/-/argparse-1.0.10.tgz#bcd6791ea5ae09725e17e5ad988134cd40b3d911"
   integrity sha512-o5Roy6tNG4SL/FOkCAN6RzjiakZS25RLYFrcMttJqbdd8BWrnA+fGz57iN5Pb06pvBGvl5gQ0B48dJlslXvoTg==
   dependencies:
     sprintf-js "~1.0.2"
-
-argparse@^2.0.1:
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/argparse/-/argparse-2.0.1.tgz#246f50f3ca78a3240f6c997e8a9bd1eac49e4b38"
-  integrity sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==
 
 arr-union@^3.1.0:
   version "3.1.0"
@@ -3578,6 +3548,11 @@ assign-symbols@^1.0.0:
   resolved "https://registry.yarnpkg.com/assign-symbols/-/assign-symbols-1.0.0.tgz#59667f41fadd4f20ccbc2bb96b8d4f7f78ec0367"
   integrity sha512-Q+JC7Whu8HhmTdBph/Tq59IoRtoy6KAm5zzPv00WdujX82lbAL8K7WVjne7vdCsAmbF4AYaDOPyO3k0kl8qIrw==
 
+astronomy-engine@2.1.19:
+  version "2.1.19"
+  resolved "https://registry.yarnpkg.com/astronomy-engine/-/astronomy-engine-2.1.19.tgz#41b9fd2afb7eba3485e3803cbd9033011f8557af"
+  integrity sha512-8yWKNf7UeNbH458h3sAJ6ZgAjE5jTXp/mNNRFoC20j2SHwZIjAQeEsBB2Q3uCFRaTCCJRv33K2XhkhZQMXoX6w==
+
 babel-plugin-macros@^3.1.0:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/babel-plugin-macros/-/babel-plugin-macros-3.1.0.tgz#9ef6dc74deb934b4db344dc973ee851d148c50c1"
@@ -3597,11 +3572,6 @@ balanced-match@^4.0.2:
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-4.0.4.tgz#bfb10662feed8196a2c62e7c68e17720c274179a"
   integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
 
-base64-js@^1.1.2:
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
-  integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
-
 baseline-browser-mapping@^2.10.44:
   version "2.11.11"
   resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.11.tgz#7e31d8b4ba8e324af999f8f35aedf0b410bea526"
@@ -3613,6 +3583,11 @@ bidi-js@^1.1.0:
   integrity sha512-fX1Onk0tdVPC7obPWB5EbJ1z7NVhLq4m2xZLq2YXBkxzMXIGRpNMU88n0EPgWseKl12J7zXs7qrDxPK4sRs2fg==
   dependencies:
     require-from-string "^2.0.2"
+
+binary-search-bounds@^2.0.3:
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/binary-search-bounds/-/binary-search-bounds-2.0.5.tgz#125e5bd399882f71e6660d4bf1186384e989fba7"
+  integrity sha512-H0ea4Fd3lS1+sTEB2TgcLoK21lLhwEJzlQv3IN47pJS976Gx4zoWe0ak3q+uYh60ppQxg9F16Ri4tS1sfD4+jA==
 
 brace-expansion@^5.0.12:
   version "5.1.0"
@@ -3628,13 +3603,6 @@ brace-expansion@^5.0.8:
   dependencies:
     balanced-match "^4.0.2"
 
-brotli@^1.3.2:
-  version "1.3.3"
-  resolved "https://registry.yarnpkg.com/brotli/-/brotli-1.3.3.tgz#7365d8cc00f12cf765d2b2c898716bcf4b604d48"
-  integrity sha512-oTKjJdShmDuGW94SyyaoQvAjf30dZaHnjJ8uAF+u2/vGJkJbJPJAT1gDiOJP5v1Zb6f9KEyW/1HpuaWIXtGHPg==
-  dependencies:
-    base64-js "^1.1.2"
-
 browserslist@^4.24.0:
   version "4.28.7"
   resolved "https://registry.yarnpkg.com/browserslist/-/browserslist-4.28.7.tgz#409046517fccd2e51cdc20f077454b7141184028"
@@ -3645,11 +3613,6 @@ browserslist@^4.24.0:
     electron-to-chromium "^1.5.393"
     node-releases "^2.0.51"
     update-browserslist-db "^1.2.3"
-
-buf-compare@^1.0.0:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/buf-compare/-/buf-compare-1.0.1.tgz#fef28da8b8113a0a0db4430b0b6467b69730b34a"
-  integrity sha512-Bvx4xH00qweepGc43xFvMs5BKASXTbHaHm6+kDYIK9p/4iFwjATQkmPKHQSgJZzKbAymhztRbXUf1Nqhzl73/Q==
 
 bytewise-core@^1.2.2:
   version "1.2.3"
@@ -3699,6 +3662,15 @@ ccount@^2.0.0:
   resolved "https://registry.yarnpkg.com/ccount/-/ccount-2.0.1.tgz#17a3bf82302e0870d6da43a01311a8bc02a3ecf5"
   integrity sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==
 
+cdt2d@1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/cdt2d/-/cdt2d-1.0.0.tgz#4f212434bcd67bdb3d68b8fef4acdc2c54415141"
+  integrity sha512-pFKb7gVhpsI6onS5HUXRoqbBIJB4CJ+KPk8kgaIVcm0zFgOxIyBT5vzifZ4j1aoGVJS0U1A+S4oFDshuLAitlA==
+  dependencies:
+    binary-search-bounds "^2.0.3"
+    robust-in-sphere "^1.1.3"
+    robust-orientation "^1.1.3"
+
 chai@^6.2.2:
   version "6.2.2"
   resolved "https://registry.yarnpkg.com/chai/-/chai-6.2.2.tgz#ae41b52c9aca87734505362717f3255facda360e"
@@ -3739,10 +3711,10 @@ character-reference-invalid@^2.0.0:
   resolved "https://registry.yarnpkg.com/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz#85c66b041e43b47210faf401278abf808ac45cb9"
   integrity sha512-iBZ4F4wRbyORVsu0jPV7gXkOsGYjGHPmAyv+HiHG8gi5PtC9KI2j1+v8/tlibRvjoWX027ypmG/n0HtO5t7unw==
 
-charenc@0.0.2:
-  version "0.0.2"
-  resolved "https://registry.yarnpkg.com/charenc/-/charenc-0.0.2.tgz#c0a1d2f3a7092e03774bfa83f14c0fc5790a8667"
-  integrity sha512-yrLQ/yVUFXkzg7EDQsPieE/53+0RlaWTs+wBrvW36cyilJ2SaDWfl4Yj7MtLTXleV9uEKefbAGUPv2/iWSooRA==
+client-only@^0.0.1:
+  version "0.0.1"
+  resolved "https://registry.yarnpkg.com/client-only/-/client-only-0.0.1.tgz#38bba5d403c41ab150bff64a95c85013cf73bca1"
+  integrity sha512-IV3Ou0jSMzZrd3pZ48nLkT9DA7Ag1pnPzaiQhpW7c3RbcqqzvzzVu+L8gfqMp/8IM2MQtSiqaCxrrcfu8I8rMA==
 
 clipboard@^2.0.11:
   version "2.0.11"
@@ -3800,6 +3772,11 @@ compare-versions@^6.1.1:
   resolved "https://registry.yarnpkg.com/compare-versions/-/compare-versions-6.1.1.tgz#7af3cc1099ba37d244b3145a9af5201b629148a9"
   integrity sha512-4hm4VPpIecmlg59CHXnRDnqGplJFrbLG4aFEl5vl6cK1u76ws3LLvX7ikFnTDl5vo39sjWD6AaDPYodJp/NNHg==
 
+compress-utils@^0.12.0:
+  version "0.12.4"
+  resolved "https://registry.yarnpkg.com/compress-utils/-/compress-utils-0.12.4.tgz#99a27c176a40aa7e77041b3fb2f45bce9a6a4e89"
+  integrity sha512-IkMhrc8MuboxLwJemroKvOkvHeW8FW7Q7msxWV9+56Eg+QL6GtW3Co7uyrkfx3u5KDAnQT7HOhFW2vvvuuUxPA==
+
 confbox@^0.1.8:
   version "0.1.8"
   resolved "https://registry.yarnpkg.com/confbox/-/confbox-0.1.8.tgz#820d73d3b3c82d9bd910652c5d4d599ef8ff8b06"
@@ -3819,19 +3796,6 @@ convert-source-map@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/convert-source-map/-/convert-source-map-2.0.0.tgz#4b560f649fc4e918dd0ab75cf4961e8bc882d82a"
   integrity sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==
-
-core-assert@^0.2.0:
-  version "0.2.1"
-  resolved "https://registry.yarnpkg.com/core-assert/-/core-assert-0.2.1.tgz#f85e2cf9bfed28f773cc8b3fa5c5b69bdc02fe3f"
-  integrity sha512-IG97qShIP+nrJCXMCgkNZgH7jZQ4n8RpPyPeXX++T6avR/KhLhgLiHKoEn5Rc1KjfycSfA9DMa6m+4C4eguHhw==
-  dependencies:
-    buf-compare "^1.0.0"
-    is-error "^2.2.0"
-
-core-util-is@~1.0.0:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/core-util-is/-/core-util-is-1.0.3.tgz#a6042d3634c2b27e9328f837b965fac83808db85"
-  integrity sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==
 
 cosmiconfig@^7.0.0:
   version "7.1.0"
@@ -3857,11 +3821,6 @@ cross-spawn@^7.0.6:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
     which "^2.0.1"
-
-crypt@0.0.2:
-  version "0.0.2"
-  resolved "https://registry.yarnpkg.com/crypt/-/crypt-0.0.2.tgz#88d7ff7ec0dfb86f713dc87bbb42d044d3e6c41b"
-  integrity sha512-mCxBlsHFYh9C+HVpiEacem8FEBnMXgU9gy4zmNC+SXAZNB/1idgp/aulFJ4FgCi7GPEVbfyng092GqL2k2rmow==
 
 csstype@3.2.3, csstype@^3.0.2, csstype@^3.2.2, csstype@^3.2.3:
   version "3.2.3"
@@ -3929,28 +3888,28 @@ debug@^4.0.0, debug@^4.1.0, debug@^4.2.0, debug@^4.3.1, debug@^4.3.2, debug@^4.4
   dependencies:
     ms "^2.1.3"
 
-deck.gl@^9.3.1:
-  version "9.4.2"
-  resolved "https://registry.yarnpkg.com/deck.gl/-/deck.gl-9.4.2.tgz#c7ff35e903d6ecf94c9699af53380f5501b3ccf6"
-  integrity sha512-63DIvk5URV6AuEvu4jpQSiaiJuf2/ezq8fal29Yf7v/Mk79Srjmwelcn1KvWOej+9uxgfWl4EgULXQAj3vdJ9A==
+deck.gl@^10.0.0:
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/deck.gl/-/deck.gl-10.0.0.tgz#187b4906ce2ce3cd6a5bd202bb4cd63d384706ee"
+  integrity sha512-3VTQi+y1AppYcuWZVrel+n1UM1IsMCw9Pop22+CyoQ8g80Itq0HY1i8oMXPbdACNcq6cvSN5+2hkZDAvcYbypA==
   dependencies:
-    "@deck.gl/aggregation-layers" "9.4.2"
-    "@deck.gl/arcgis" "9.4.2"
-    "@deck.gl/carto" "9.4.2"
-    "@deck.gl/core" "9.4.2"
-    "@deck.gl/extensions" "9.4.2"
-    "@deck.gl/geo-layers" "9.4.2"
-    "@deck.gl/google-maps" "9.4.2"
-    "@deck.gl/json" "9.4.2"
-    "@deck.gl/layers" "9.4.2"
-    "@deck.gl/mapbox" "9.4.2"
-    "@deck.gl/maplibre" "9.4.2"
-    "@deck.gl/mesh-layers" "9.4.2"
-    "@deck.gl/react" "9.4.2"
-    "@deck.gl/widgets" "9.4.2"
-    "@loaders.gl/core" "^4.4.3"
-    "@luma.gl/core" "^9.4.2"
-    "@luma.gl/engine" "^9.4.2"
+    "@deck.gl/aggregation-layers" "10.0.0"
+    "@deck.gl/arcgis" "10.0.0"
+    "@deck.gl/carto" "10.0.0"
+    "@deck.gl/core" "10.0.0"
+    "@deck.gl/extensions" "10.0.0"
+    "@deck.gl/geo-layers" "10.0.0"
+    "@deck.gl/google-maps" "10.0.0"
+    "@deck.gl/json" "10.0.0"
+    "@deck.gl/layers" "10.0.0"
+    "@deck.gl/mapbox" "10.0.0"
+    "@deck.gl/maplibre" "10.0.0"
+    "@deck.gl/mesh-layers" "10.0.0"
+    "@deck.gl/react" "10.0.0"
+    "@deck.gl/widgets" "10.0.0"
+    "@loaders.gl/core" "~5.0.10"
+    "@luma.gl/core" "~10.0.7"
+    "@luma.gl/engine" "~10.0.7"
 
 decode-named-character-reference@^1.0.0:
   version "1.3.0"
@@ -3963,13 +3922,6 @@ deep-is@^0.1.3:
   version "0.1.4"
   resolved "https://registry.yarnpkg.com/deep-is/-/deep-is-0.1.4.tgz#a6f2dce612fadd2ef1f519b73551f17e85199831"
   integrity sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==
-
-deep-strict-equal@^0.2.0:
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/deep-strict-equal/-/deep-strict-equal-0.2.0.tgz#4a078147a8ab57f6a0d4f5547243cd22f44eb4e4"
-  integrity sha512-3daSWyvZ/zwJvuMGlzG1O+Ow0YSadGfb3jsh9xoCutv2tWyB9dA4YvR9L9/fSdDZa2dByYQe+TqapSGUrjnkoA==
-  dependencies:
-    core-assert "^0.2.0"
 
 delegate@^3.1.2:
   version "3.2.0"
@@ -4262,35 +4214,15 @@ fast-uri@^3.0.1:
   resolved "https://registry.yarnpkg.com/fast-uri/-/fast-uri-3.1.9.tgz#f1deba822b1d6ac79da2f860e872a63470cff203"
   integrity sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==
 
-fast-xml-builder@^1.3.2:
-  version "1.3.2"
-  resolved "https://registry.yarnpkg.com/fast-xml-builder/-/fast-xml-builder-1.3.2.tgz#08837335066983b7659f342ce1559869c068192e"
-  integrity sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ==
-  dependencies:
-    path-expression-matcher "^1.6.2"
-    xml-naming "^0.3.0"
-
-fast-xml-parser@^5.3.6:
-  version "5.12.1"
-  resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.1.tgz#a0f3ebed7a1107db9456c0dd0ed233cbc00ae709"
-  integrity sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==
-  dependencies:
-    "@nodable/entities" "^3.1.0"
-    fast-xml-builder "^1.3.2"
-    is-unsafe "^2.0.3"
-    path-expression-matcher "^1.6.2"
-    strnum "^2.5.1"
-    xml-naming "^0.3.0"
-
 fdir@^6.5.0:
   version "6.5.0"
   resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.5.0.tgz#ed2ab967a331ade62f18d077dae192684d50d350"
   integrity sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==
 
-fflate@0.7.4:
-  version "0.7.4"
-  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.7.4.tgz#61587e5d958fdabb5a9368a302c25363f4f69f50"
-  integrity sha512-5u2V/CDW15QM1XbbgS+0DfPxVB+jUKhWEKuuFuHncbk3tEEqzmoXL+2KyOFuKGqOnmdIy0/davWF1CkuwtibCw==
+fflate@^0.8.2:
+  version "0.8.4"
+  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.8.4.tgz#a30a20ba2cadec377d4a029cb9e530e9af10c880"
+  integrity sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==
 
 "file-entry-cache@11.1.5 || >11.1.6 <12":
   version "11.1.5"
@@ -4384,6 +4316,20 @@ gensync@^1.0.0-beta.2:
   resolved "https://registry.yarnpkg.com/gensync/-/gensync-1.0.0-beta.2.tgz#32a6ee76c3d7f52d46b2b1ae5d93fea8580a25e0"
   integrity sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==
 
+geotiff@^2.1.0:
+  version "2.1.3"
+  resolved "https://registry.yarnpkg.com/geotiff/-/geotiff-2.1.3.tgz#993f40f2aa6aa65fb1e0451d86dd22ca8e66910c"
+  integrity sha512-PT6uoF5a1+kbC3tHmZSUsLHBp2QJlHasxxxxPW47QIY1VBKpFB+FcDvX+MxER6UzgLQZ0xDzJ9s48B9JbOCTqA==
+  dependencies:
+    "@petamoriken/float16" "^3.4.7"
+    lerc "^3.0.0"
+    pako "^2.0.4"
+    parse-headers "^2.0.2"
+    quick-lru "^6.1.1"
+    web-worker "^1.2.0"
+    xml-utils "^1.0.2"
+    zstddec "^0.1.0"
+
 get-value@^2.0.2, get-value@^2.0.6:
   version "2.0.6"
   resolved "https://registry.yarnpkg.com/get-value/-/get-value-2.0.6.tgz#dc15ca1c672387ca76bd37ac0a395ba2042a2c28"
@@ -4423,7 +4369,7 @@ graceful-fs@^4.1.6, graceful-fs@^4.2.0:
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
   integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
 
-h3-js@^4.1.0, h3-js@^4.4.0:
+h3-js@^4.1.0, h3-js@^4.4.0, h3-js@^4.5.0:
   version "4.5.0"
   resolved "https://registry.yarnpkg.com/h3-js/-/h3-js-4.5.0.tgz#7866812ef3b6432652ee0ace74a527572f6644c5"
   integrity sha512-uKmdPc+DuarnR+XqZxEuWOMw7KzzKROrx3MLeJpFnMOs78S9M5eZ+X5RieS9UcSFQqbeXzbfWuX/W9Pyajinqw==
@@ -4546,16 +4492,6 @@ ignore@^7.0.5:
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.6.tgz#6a57aaef4c90df27ac3590875d29e8f11988c88e"
   integrity sha512-BAg6QkE8W+TuQLrrw0Ugr7HegXduRuuj8/ti2kSOc+jz1dmx8/WNcjr6XGnq5YpDWxFwwaavqD0+jIUOKelTsw==
 
-image-size@^0.7.4:
-  version "0.7.5"
-  resolved "https://registry.yarnpkg.com/image-size/-/image-size-0.7.5.tgz#269f357cf5797cb44683dfa99790e54c705ead04"
-  integrity sha512-Hiyv+mXHfFEP7LzUL/llg9RwFxxY+o9N3JVLIeG5E7iFIFAalxvRU9UZthBdYDEVnzHMgjnKJPPpay5BWf1g9g==
-
-immediate@~3.0.5:
-  version "3.0.6"
-  resolved "https://registry.yarnpkg.com/immediate/-/immediate-3.0.6.tgz#9db1dbd0faf8de6fbe0f5dd5e56bb606280de69b"
-  integrity sha512-XXOFtyqDjNDAQxVfYxuF7g9Il/IbWmmlQg2MYKOH8ExIT1qg6xc4zyS3HaEEATgs1btfzxq15ciUiY7gjSXRGQ==
-
 import-fresh@^3.2.1:
   version "3.3.1"
   resolved "https://registry.yarnpkg.com/import-fresh/-/import-fresh-3.3.1.tgz#9cecb56503c0ada1f2741dbbd6546e4b13b57ccf"
@@ -4573,11 +4509,6 @@ imurmurhash@^0.1.4:
   version "0.1.4"
   resolved "https://registry.yarnpkg.com/imurmurhash/-/imurmurhash-0.1.4.tgz#9218b9b2b928a238b13dc4fb6b6d576f231453ea"
   integrity sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==
-
-inherits@~2.0.3:
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/inherits/-/inherits-2.0.4.tgz#0fa2c64f932917c3433a0ded55363aae37416b7c"
-  integrity sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==
 
 inline-style-parser@0.2.7:
   version "0.2.7"
@@ -4607,11 +4538,6 @@ is-arrayish@^0.2.1:
   resolved "https://registry.yarnpkg.com/is-arrayish/-/is-arrayish-0.2.1.tgz#77c99840527aa8ecb1a8ba697b80645a7a926a9d"
   integrity sha512-zz06S8t0ozoDXMG+ube26zeCTNXcKIPJZJi8hBrF4idCLms4CG9QtK7qBl1boi5ODzFpjswb5JPmHCbMpjaYzg==
 
-is-buffer@~1.1.6:
-  version "1.1.6"
-  resolved "https://registry.yarnpkg.com/is-buffer/-/is-buffer-1.1.6.tgz#efaa2ea9daa0d7ab2ea13a97b2b8ad51fefbe8be"
-  integrity sha512-NcdALwpXkTm5Zvvbk7owOUSvVvBKDgKP5/ewfXEznmQFfs4ZRmanOeKBTjRVjka3QFoN6XJ+9F3USqfHqTaU5w==
-
 is-core-module@^2.17.0:
   version "2.17.0"
   resolved "https://registry.yarnpkg.com/is-core-module/-/is-core-module-2.17.0.tgz#75c1c76236c9f7e38ddbfff292e127dc13b21027"
@@ -4623,11 +4549,6 @@ is-decimal@^2.0.0:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/is-decimal/-/is-decimal-2.0.1.tgz#9469d2dc190d0214fd87d78b78caecc0cc14eef7"
   integrity sha512-AAB9hiomQs5DXWcRB1rqsxGUstbRroFOPPVAomNk/3XHR5JyEZChOyTWe2oayKnsSsr/kcGqF+z6yuH6HHpN0A==
-
-is-error@^2.2.0:
-  version "2.2.2"
-  resolved "https://registry.yarnpkg.com/is-error/-/is-error-2.2.2.tgz#c10ade187b3c93510c5470a5567833ee25649843"
-  integrity sha512-IOQqts/aHWbiisY5DuPJQ0gcbvaLFCa7fBa9xoLfxBZvQ+ZI/Zh9xoI7Gk+G64N0FdK4AbibytHht2tWgpJWLg==
 
 is-extendable@^0.1.0, is-extendable@^0.1.1:
   version "0.1.1"
@@ -4675,16 +4596,6 @@ is-plain-object@^2.0.3, is-plain-object@^2.0.4:
   dependencies:
     isobject "^3.0.1"
 
-is-unsafe@^2.0.3:
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/is-unsafe/-/is-unsafe-2.0.3.tgz#c8bc72c9d354dc9483dab9c26ff69bf5ec68d7b0"
-  integrity sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ==
-
-isarray@~1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/isarray/-/isarray-1.0.0.tgz#bb935d48582cba168c06834957a54a3e07124f11"
-  integrity sha512-VLghIWNM6ELQzo7zwmcg0NmTVyWKYjvIeM83yjp0wRDTmUnrM678fQbcKBo6n2CJEF0szoG//ytg+TKla89ALQ==
-
 isexe@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/isexe/-/isexe-2.0.0.tgz#e8fbf374dc556ff8947a10dcb0572d633f2cfa10"
@@ -4695,6 +4606,13 @@ isobject@^3.0.1:
   resolved "https://registry.yarnpkg.com/isobject/-/isobject-3.0.1.tgz#4e431e92b11a9731636aa1f9c8d1ccbcfdab78df"
   integrity sha512-WhB9zCku7EGTj/HQQRz5aUQEUeoQZH2bWcltRErOpymJ4boYE6wL9Tbr23krRPSZ+C5zqNSrSw+Cc7sZZ4b7vg==
 
+its-fine@^2.0.0:
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/its-fine/-/its-fine-2.1.1.tgz#e61e716ac9061e83ff63f8e052373daed2d5e8b6"
+  integrity sha512-C5ZoVkeqSt0Aje0tzESO+iT/EQpNFNL39GkP7mCACtoZUFD6GcyerFCr6kp0ZtiII4W9HoYkY48Soy5xE/uHKw==
+  dependencies:
+    "@types/react-reconciler" "^0.28.9"
+
 jju@~1.4.0:
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/jju/-/jju-1.4.0.tgz#a3abe2718af241a2b2904f84a625970f389ae32a"
@@ -4704,11 +4622,6 @@ js-tokens@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
   integrity sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==
-
-jsep@^0.3.0:
-  version "0.3.5"
-  resolved "https://registry.yarnpkg.com/jsep/-/jsep-0.3.5.tgz#3fd79ebd92f6f434e4857d5272aaeef7d948264d"
-  integrity sha512-AoRLBDc6JNnKjNcmonituEABS5bcfqDhQAWWXNTFrqu6nVXBpBAGfcoTGZMFlIrh9FjmE1CQyX9CTNwZrXMMDA==
 
 jsep@^1.4.0:
   version "1.4.0"
@@ -4774,16 +4687,6 @@ jsonfile@^6.0.1:
   optionalDependencies:
     graceful-fs "^4.1.6"
 
-jszip@^3.1.5:
-  version "3.10.1"
-  resolved "https://registry.yarnpkg.com/jszip/-/jszip-3.10.1.tgz#34aee70eb18ea1faec2f589208a157d1feb091c2"
-  integrity sha512-xXDvecyTpGLrqFrvkrUSoxxfJI5AH7U8zxxtVclpsUtMCq4JQ290LY8AW5c7Ggnr/Y/oK+bQMbqK2qmtk3pN4g==
-  dependencies:
-    lie "~3.3.0"
-    pako "~1.0.2"
-    readable-stream "~2.3.6"
-    setimmediate "^1.0.5"
-
 jwt-decode@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/jwt-decode/-/jwt-decode-4.0.0.tgz#2270352425fd413785b2faf11f6e755c5151bd4b"
@@ -4806,10 +4709,10 @@ kolorist@^1.8.0:
   resolved "https://registry.yarnpkg.com/kolorist/-/kolorist-1.8.0.tgz#edddbbbc7894bc13302cdf740af6374d4a04743c"
   integrity sha512-Y+60/zizpJ3HRH8DCss+q95yr6145JXZo46OTpFvDZWLfRCE4qChOyk1b26nMaNpfHHgxagk9dXT5OP0Tfe+dQ==
 
-ktx-parse@^0.7.0:
-  version "0.7.1"
-  resolved "https://registry.yarnpkg.com/ktx-parse/-/ktx-parse-0.7.1.tgz#d41514256d7d63acb8ef6ae62dc66f16efc1c39c"
-  integrity sha512-FeA3g56ksdFNwjXJJsc1CCc7co+AJYDp6ipIp878zZ2bU8kWROatLYf39TQEd4/XRSUvBXovQ8gaVKWPXsCLEQ==
+lerc@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/lerc/-/lerc-3.0.0.tgz#36f36fbd4ba46f0abf4833799fff2e7d6865f5cb"
+  integrity sha512-Rm4J/WaHhRa93nCN2mwWDZFoRVF18G1f47C+kvQWyHGEZxFpTUi73p7lMVSAndyxGt6lJ2/CFbOcf9ra5p8aww==
 
 lerc@^4.2.0:
   version "4.2.0"
@@ -4823,13 +4726,6 @@ levn@^0.4.1:
   dependencies:
     prelude-ls "^1.2.1"
     type-check "~0.4.0"
-
-lie@~3.3.0:
-  version "3.3.0"
-  resolved "https://registry.yarnpkg.com/lie/-/lie-3.3.0.tgz#dcf82dee545f46074daf200c7c1c5a08e0f40f6a"
-  integrity sha512-UaiMJzeWRlEujzAuw5LokY1L5ecNQYZKfmyZ9L7wDHb/p5etKaxXhohBcrw0EYby+G/NA52vRSN4N39dxHAIwQ==
-  dependencies:
-    immediate "~3.0.5"
 
 lightningcss-android-arm64@1.33.0:
   version "1.33.0"
@@ -4943,11 +4839,6 @@ long@^3.2.0:
   resolved "https://registry.yarnpkg.com/long/-/long-3.2.0.tgz#d821b7138ca1cb581c172990ef14db200b5c474b"
   integrity sha512-ZYvPPOMqUwPoDsbJaR10iQJYnMuZhRTvHYl62ErLIEX7RgFlziSBUUvrt3OVfc47QlHHpzPZYP17g3Fv7oeJkg==
 
-long@^5.2.1:
-  version "5.3.2"
-  resolved "https://registry.yarnpkg.com/long/-/long-5.3.2.tgz#1d84463095999262d7d7b7f8bfd4a8cc55167f83"
-  integrity sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA==
-
 longest-streak@^3.0.0:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/longest-streak/-/longest-streak-3.1.0.tgz#62fa67cd958742a1574af9f39866364102d90cd4"
@@ -4964,11 +4855,6 @@ lunr@^2.3.9:
   version "2.3.9"
   resolved "https://registry.yarnpkg.com/lunr/-/lunr-2.3.9.tgz#18b123142832337dd6e964df1a5a7707b25d35e1"
   integrity sha512-zTU3DaZaF3Rt9rhN3uBMGQD3dD2/vFQqnvZCDv4dl5iOzq2IZQqTxu90r4E5J+nP70J3ilqVCrbho2eWaeW8Ow==
-
-lz4js@^0.2.0:
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/lz4js/-/lz4js-0.2.0.tgz#09f1a397cb2158f675146c3351dde85058cb322f"
-  integrity sha512-gY2Ia9Lm7Ep8qMiuGRhvUq0Q7qUereeldZPP1PMEJxPtEWHJLqw9pgX68oHajBH0nzJK4MaZEA/YNV3jT8u8Bg==
 
 magic-string@^0.30.17, magic-string@^0.30.21:
   version "0.30.21"
@@ -5013,15 +4899,6 @@ markdown-it@^14.3.0:
     mdurl "^2.0.0"
     punycode.js "^2.3.1"
     uc.micro "^2.1.0"
-
-md5@^2.3.0:
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/md5/-/md5-2.3.0.tgz#c3da9a6aae3a30b46b7b0c349b87b110dc3bda4f"
-  integrity sha512-T1GITYmFaKuO91vxyoQMFETst+O71VUPEU3ze5GNzDm0OWdP8v1ziTaAEPUr/3kLsY3Sftgz242A1SetQiDL7g==
-  dependencies:
-    charenc "0.0.2"
-    crypt "0.0.2"
-    is-buffer "~1.1.6"
 
 mdast-util-from-markdown@^2.0.0:
   version "2.0.3"
@@ -5132,11 +5009,6 @@ mdurl@^2.0.0:
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/mdurl/-/mdurl-2.1.0.tgz#d711d3f7bce7f22c487c91be78545f356fa96573"
   integrity sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==
-
-meshoptimizer@^1.2.0:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/meshoptimizer/-/meshoptimizer-1.2.0.tgz#3dcbf6a0f78a721adbb5869818c31518a89fd2df"
-  integrity sha512-davRZeIJbxJrE24cwQle7ZDsxjdk/OphNOV83oX+efQinyoHY9Jcyz3MHbaoG0qySZajldGztNZ1RN/T19PZsg==
 
 mgrs@1.0.0:
   version "1.0.0"
@@ -5455,6 +5327,11 @@ oniguruma-to-es@^4.3.6:
     regex "^6.1.0"
     regex-recursion "^6.0.2"
 
+open-location-code@^1.0.3:
+  version "1.0.3"
+  resolved "https://registry.yarnpkg.com/open-location-code/-/open-location-code-1.0.3.tgz#5ea1a34ee5221c6cafa04392e1bd906fd7488f7e"
+  integrity sha512-DBm14BSn40Ee241n80zIFXIT6+y8Tb0I+jTdosLJ8Sidvr2qONvymwqymVbHV2nS+1gkDZ5eTNpnOIVV0Kn2fw==
+
 optionator@^0.9.3:
   version "0.9.4"
   resolved "https://registry.yarnpkg.com/optionator/-/optionator-0.9.4.tgz#7ea1c1a5d91d764fb282139c88fe11e182a3a734"
@@ -5481,10 +5358,10 @@ p-locate@^5.0.0:
   dependencies:
     p-limit "^3.0.2"
 
-pako@1.0.11, pako@~1.0.2:
-  version "1.0.11"
-  resolved "https://registry.yarnpkg.com/pako/-/pako-1.0.11.tgz#6c9599d340d54dfd3946380252a35705a6b992bf"
-  integrity sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==
+pako@^2.0.4:
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/pako/-/pako-2.2.0.tgz#246b9d4c841a8d308e484c0d03786651b143e63a"
+  integrity sha512-zJq6RP/5q+TO2OpFV3FHzlPnFjmkb7Nc99a5SNjJE+uu/PkpChs+NIZSSzbBoD+6kjiISXjfYdwj1ZRQ81dz/w==
 
 parent-module@^1.0.0:
   version "1.0.1"
@@ -5506,6 +5383,11 @@ parse-entities@^4.0.0:
     is-decimal "^2.0.0"
     is-hexadecimal "^2.0.0"
 
+parse-headers@^2.0.2:
+  version "2.0.6"
+  resolved "https://registry.yarnpkg.com/parse-headers/-/parse-headers-2.0.6.tgz#7940f0abe5fe65df2dd25d4ce8800cb35b49d01c"
+  integrity sha512-Tz11t3uKztEW5FEVZnj1ox8GKblWn+PvHY9TmJV5Mll2uHEwRdR/5Li1OlXoECjLYkApdhWy44ocONwXLiKO5A==
+
 parse-json@^5.0.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/parse-json/-/parse-json-5.2.0.tgz#c76fc66dee54231c962b22bcc8a72cf2f99753cd"
@@ -5525,11 +5407,6 @@ path-exists@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/path-exists/-/path-exists-4.0.0.tgz#513bdbe2d3b95d7762e8c1137efa195c6c61b5b3"
   integrity sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==
-
-path-expression-matcher@^1.6.2:
-  version "1.6.2"
-  resolved "https://registry.yarnpkg.com/path-expression-matcher/-/path-expression-matcher-1.6.2.tgz#567c73c07197e9dcef24e90edcdc571056599168"
-  integrity sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ==
 
 path-key@^3.1.0:
   version "3.1.1"
@@ -5611,6 +5488,13 @@ playwright@^1.59.1:
   dependencies:
     playwright-core "1.66.0"
 
+pmtiles@^4.5.0:
+  version "4.5.0"
+  resolved "https://registry.yarnpkg.com/pmtiles/-/pmtiles-4.5.0.tgz#09172312c8691e4ce66677f77aeb6c125d33cf32"
+  integrity sha512-CBeD4SoUluFziGdy/8k7FOjQxQy486n+929W/tWophauvMICpkZ26vGBWhDt/6b1FZQWNaf4jFdT/5+q0Wii5w==
+  dependencies:
+    fflate "^0.8.2"
+
 pngjs@^7.0.0:
   version "7.0.0"
   resolved "https://registry.yarnpkg.com/pngjs/-/pngjs-7.0.0.tgz#a8b7446020ebbc6ac739db6c5415a65d17090e26"
@@ -5650,10 +5534,10 @@ prettier@^3.8.3:
   resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
   integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
 
-process-nextick-args@~2.0.0:
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/process-nextick-args/-/process-nextick-args-2.0.1.tgz#7820d9b16120cc55ca9ae7792680ae7dba6d7fe2"
-  integrity sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==
+probe.gl@^5.0.0, probe.gl@~5.0.0:
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/probe.gl/-/probe.gl-5.0.0.tgz#7ab6c9bc3df01eca426c88187bbdc339bb37df87"
+  integrity sha512-pFTQNV9cVPL6pT6w85WBvCQKwWMzO+v8j3Drw80uITeB1xuJ+S4vLQPvA26o6vV+qgfdIlRmy1i7rcPS/SG8oQ==
 
 proj4@^2.22.0, proj4@^2.9.2:
   version "2.22.0"
@@ -5713,6 +5597,11 @@ quansync@^0.2.11:
   version "0.2.11"
   resolved "https://registry.yarnpkg.com/quansync/-/quansync-0.2.11.tgz#f9c3adda2e1272e4f8cf3f1457b04cbdb4ee692a"
   integrity sha512-AifT7QEbW9Nri4tAwR5M/uzpBuqfZf+zwaEM/QkzEjj7NBuFD2rBuy0K3dE+8wltbezDV7JMA0WfnCPYRSYbXA==
+
+quick-lru@^6.1.1:
+  version "6.1.2"
+  resolved "https://registry.yarnpkg.com/quick-lru/-/quick-lru-6.1.2.tgz#e9a90524108629be35287d0b864e7ad6ceb3659e"
+  integrity sha512-AAFUA5O1d83pIHEhJwWCq/RQcRukCkn/NSm2QsTEMle5f2hP0ChI2+3Xb051PZCkLryI/Ir1MVKviT2FIloaTQ==
 
 quickselect@^3.0.0:
   version "3.0.0"
@@ -5776,23 +5665,17 @@ react-oidc-context@^3.3.1:
   resolved "https://registry.yarnpkg.com/react-oidc-context/-/react-oidc-context-3.3.1.tgz#34292c2ac365cbdbcd3e8da30a2ae49fb21a3c05"
   integrity sha512-/Azvm9W4DhhOtSDBE73kFInh1b6zZRRfILKbgmk2syExMF0PCYJOn/dGdOOi2BFX8x0rCeUe45NXHU+/+xDcrQ==
 
+react-reconciler@0.33.0:
+  version "0.33.0"
+  resolved "https://registry.yarnpkg.com/react-reconciler/-/react-reconciler-0.33.0.tgz#9dd20208d45baa5b0b4701781f858236657f15e1"
+  integrity sha512-KetWRytFv1epdpJc3J4G75I4WrplZE5jOL7Yq0p34+OVOKF4Se7WrdIdVC45XsSSmUTlht2FM/fM1FZb1mfQeA==
+  dependencies:
+    scheduler "^0.27.0"
+
 react@^19.2.5:
   version "19.3.1"
   resolved "https://registry.yarnpkg.com/react/-/react-19.3.1.tgz#26e9523fc36ea06be5050ebb780249a133260ad7"
   integrity sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==
-
-readable-stream@~2.3.6:
-  version "2.3.8"
-  resolved "https://registry.yarnpkg.com/readable-stream/-/readable-stream-2.3.8.tgz#91125e8042bba1b9887f49345f6277027ce8be9b"
-  integrity sha512-8p0AUk4XODgIewSi0l8Epjs+EVnWiK7NoDIEGU0HhE7+ZyY8D1IMY7odu5lRrFXGg71L15KG8QrPmum45RTtdA==
-  dependencies:
-    core-util-is "~1.0.0"
-    inherits "~2.0.3"
-    isarray "~1.0.0"
-    process-nextick-args "~2.0.0"
-    safe-buffer "~5.1.1"
-    string_decoder "~1.1.1"
-    util-deprecate "~1.0.1"
 
 regex-recursion@^6.0.2:
   version "6.0.2"
@@ -5861,6 +5744,49 @@ resolve@^1.19.0, resolve@~1.22.1, resolve@~1.22.2:
     path-parse "^1.0.7"
     supports-preserve-symlinks-flag "^1.0.0"
 
+robust-in-sphere@^1.1.3:
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/robust-in-sphere/-/robust-in-sphere-1.2.1.tgz#ece3c2ae0fdf36b351680566adea7e93c6ba46da"
+  integrity sha512-3zJdcMIOP1gdwux93MKTS0RiMYEGwQBoE5R1IW/9ZQmGeZzP7f7i4+xdcK8ujJvF/dEOS1WPuI9IB1WNFbj3Cg==
+  dependencies:
+    robust-scale "^1.0.0"
+    robust-subtract "^1.0.0"
+    robust-sum "^1.0.0"
+    two-product "^1.0.0"
+
+robust-orientation@^1.1.3:
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/robust-orientation/-/robust-orientation-1.2.1.tgz#f6c2b00a5df5f1cb9597be63a45190f273899361"
+  integrity sha512-FuTptgKwY6iNuU15nrIJDLjXzCChWB+T4AvksRtwPS/WZ3HuP1CElCm1t+OBfgQKfWbtZIawip+61k7+buRKAg==
+  dependencies:
+    robust-scale "^1.0.2"
+    robust-subtract "^1.0.0"
+    robust-sum "^1.0.0"
+    two-product "^1.0.2"
+
+robust-predicates@^3.0.2:
+  version "3.0.3"
+  resolved "https://registry.yarnpkg.com/robust-predicates/-/robust-predicates-3.0.3.tgz#1099061b3349e2c5abec6c2ab0acd440d24d4062"
+  integrity sha512-NS3levdsRIUOmiJ8FZWCP7LG3QpJyrs/TE0Zpf1yvZu8cAJJ6QMW92H1c7kWpdIHo8RvmLxN/o2JXTKHp74lUA==
+
+robust-scale@^1.0.0, robust-scale@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/robust-scale/-/robust-scale-1.0.2.tgz#775132ed09542d028e58b2cc79c06290bcf78c32"
+  integrity sha512-jBR91a/vomMAzazwpsPTPeuTPPmWBacwA+WYGNKcRGSh6xweuQ2ZbjRZ4v792/bZOhRKXRiQH0F48AvuajY0tQ==
+  dependencies:
+    two-product "^1.0.2"
+    two-sum "^1.0.0"
+
+robust-subtract@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/robust-subtract/-/robust-subtract-1.0.0.tgz#e0b164e1ed8ba4e3a5dda45a12038348dbed3e9a"
+  integrity sha512-xhKUno+Rl+trmxAIVwjQMiVdpF5llxytozXJOdoT4eTIqmqsndQqFb1A0oiW3sZGlhMRhOi6pAD4MF1YYW6o/A==
+
+robust-sum@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/robust-sum/-/robust-sum-1.0.0.tgz#16646e525292b4d25d82757a286955e0bbfa53d9"
+  integrity sha512-AvLExwpaqUqD1uwLU6MwzzfRdaI6VEZsyvQ3IAQ0ZJ08v1H+DTyqskrf2ZJyh0BDduFVLN7H04Zmc+qTiahhAw==
+
 rolldown@~1.4.0:
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/rolldown/-/rolldown-1.4.0.tgz#ced7530093b2e457714d8cf1f7e3f6e525fc2c35"
@@ -5926,10 +5852,10 @@ rw@^1.3.3:
   resolved "https://registry.yarnpkg.com/rw/-/rw-1.3.3.tgz#3f862dfa91ab766b14885ef4d01124bfda074fb4"
   integrity sha512-PdhdWy89SiZogBLaw42zdeqtRJ//zFd2PgQavcICDUgJT5oW10QCRKbJ6bg4r0/UY2M6BWd5tkxuGFRvCkgfHQ==
 
-safe-buffer@~5.1.0, safe-buffer@~5.1.1:
-  version "5.1.2"
-  resolved "https://registry.yarnpkg.com/safe-buffer/-/safe-buffer-5.1.2.tgz#991ec69d296e0313747d59bdfd2b745c35f8828d"
-  integrity sha512-Gd2UZBJDkXlY7GbJxfsE8/nvKkUEU1G38c1siN6QP6a9PT9MmHB8GnpscSmMJSoF8LOIrt8ud/wPtojys4G6+g==
+scheduler@^0.27.0:
+  version "0.27.0"
+  resolved "https://registry.yarnpkg.com/scheduler/-/scheduler-0.27.0.tgz#0c4ef82d67d1e5c1e359e8fc76d3a87f045fe5bd"
+  integrity sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==
 
 scheduler@^0.28.0:
   version "0.28.0"
@@ -5965,11 +5891,6 @@ set-value@^2.0.1:
     is-extendable "^0.1.1"
     is-plain-object "^2.0.3"
     split-string "^3.0.1"
-
-setimmediate@^1.0.5:
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/setimmediate/-/setimmediate-1.0.5.tgz#290cbb232e306942d7d7ea9b83732ab7856f8285"
-  integrity sha512-MATJdZp8sLqDl/68LfQmbP8zKPLQNV6BIZoIgrscFDQ+RsvK/BxeDQOgyxKKoh0y/8h3BqVFnCqQ/gd+reiIXA==
 
 shebang-command@^2.0.0:
   version "2.0.0"
@@ -6010,11 +5931,6 @@ sirv@^3.0.2:
     "@polka/url" "^1.0.0-next.24"
     mrmime "^2.0.0"
     totalist "^3.0.0"
-
-snappyjs@^0.6.1:
-  version "0.6.1"
-  resolved "https://registry.yarnpkg.com/snappyjs/-/snappyjs-0.6.1.tgz#9bca9ff8c54b133a9cc84a71d22779e97fc51878"
-  integrity sha512-YIK6I2lsH072UE0aOFxxY1dPDCS43I5ktqHpeAsuLNYWkE5pGxRGWfDM4/vSUfNzXjC1Ivzt3qx31PCLmc9yqg==
 
 sort-asc@^0.2.0:
   version "0.2.0"
@@ -6058,6 +5974,11 @@ space-separated-tokens@^2.0.0:
   resolved "https://registry.yarnpkg.com/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz#1ecd9d2350a3844572c3f4a312bceb018348859f"
   integrity sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==
 
+splaytree@^3.1.0:
+  version "3.2.4"
+  resolved "https://registry.yarnpkg.com/splaytree/-/splaytree-3.2.4.tgz#4819411e43084d4391397c9fa1d4fada2c55b1b4"
+  integrity sha512-8Fy9uIWy1HeLj+z3P9miHqxFjKGP5UFWgoaS9SsXv3Eto6MQWU7iReJX4asWCITAUMe0RQMh9irmksob+nTskw==
+
 split-string@^3.0.1:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/split-string/-/split-string-3.1.0.tgz#7cb09dda3a86585705c64b39a6466038682e8fe2"
@@ -6095,13 +6016,6 @@ string-argv@~0.3.1:
   resolved "https://registry.yarnpkg.com/string-argv/-/string-argv-0.3.2.tgz#2b6d0ef24b656274d957d54e0a4bbf6153dc02b6"
   integrity sha512-aqD2Q0144Z+/RqG52NeHEkZauTAUWJO8c6yTftGJKO3Tja5tUgIfmIl6kExvhtxSDP7fXB6DvzkfMpCd/F3G+Q==
 
-string_decoder@~1.1.1:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/string_decoder/-/string_decoder-1.1.1.tgz#9cf1611ba62685d7030ae9e4ba34149c3af03fc8"
-  integrity sha512-n/ShnvDi6FHbbVfviro+WojiFzv+s8MPMHBczVePfUpDJLwoLT0ht1l4YwBCbi8pJAveEEdnkHyPyTP/mzRfwg==
-  dependencies:
-    safe-buffer "~5.1.0"
-
 stringify-entities@^4.0.0:
   version "4.0.4"
   resolved "https://registry.yarnpkg.com/stringify-entities/-/stringify-entities-4.0.4.tgz#b3b79ef5f277cc4ac73caeb0236c5ba939b3a4f3"
@@ -6109,13 +6023,6 @@ stringify-entities@^4.0.0:
   dependencies:
     character-entities-html4 "^2.0.0"
     character-entities-legacy "^3.0.0"
-
-strnum@^2.5.1:
-  version "2.5.1"
-  resolved "https://registry.yarnpkg.com/strnum/-/strnum-2.5.1.tgz#6b2f52021fa47589c3cf643afd80032dfa312b78"
-  integrity sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==
-  dependencies:
-    anynum "^1.0.1"
 
 style-to-js@^1.0.0:
   version "1.1.21"
@@ -6162,14 +6069,6 @@ table-layout@^4.1.1:
   dependencies:
     array-back "^6.2.2"
     wordwrapjs "^5.1.0"
-
-texture-compressor@^1.0.2:
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/texture-compressor/-/texture-compressor-1.0.2.tgz#b5a54a9e5f9eb884d7c33b149f1f23a429465cd4"
-  integrity sha512-dStVgoaQ11mA5htJ+RzZ51ZxIZqNOgWKAIvtjLrW1AliQQLCmrDqNzQZ8Jh91YealQ95DXt4MEduLzJmbs6lig==
-  dependencies:
-    argparse "^1.0.10"
-    image-size "^0.7.4"
 
 threads@^1.7.0:
   version "1.7.0"
@@ -6248,6 +6147,16 @@ tslib@^2.6.2, tslib@^2.8.0, tslib@^2.8.1:
   resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.8.1.tgz#612efe4ed235d567e8aba5f2a5fab70280ade83f"
   integrity sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==
 
+two-product@^1.0.0, two-product@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/two-product/-/two-product-1.0.2.tgz#67d95d4b257a921e2cb4bd7af9511f9088522eaa"
+  integrity sha512-vOyrqmeYvzjToVM08iU52OFocWT6eB/I5LUWYnxeAPGXAhAxXYU/Yr/R2uY5/5n4bvJQL9AQulIuxpIsMoT8XQ==
+
+two-sum@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/two-sum/-/two-sum-1.0.0.tgz#31d3f32239e4f731eca9df9155e2b297f008ab64"
+  integrity sha512-phP48e8AawgsNUjEY2WvoIWqdie8PoiDZGxTDv70LDr01uX5wLEQbOgSP7Z/B6+SW5oLtbe8qaYX2fKJs3CGTw==
+
 type-check@^0.4.0, type-check@~0.4.0:
   version "0.4.0"
   resolved "https://registry.yarnpkg.com/type-check/-/type-check-0.4.0.tgz#07b8203bfa7056c0657050e3ccd2c37730bab8f1"
@@ -6322,11 +6231,6 @@ undici-types@~6.21.0:
   version "6.21.0"
   resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-6.21.0.tgz#691d00af3909be93a7faa13be61b3a5b50ef12cb"
   integrity sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==
-
-undici-types@~8.3.0:
-  version "8.3.0"
-  resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-8.3.0.tgz#44e9fc9f3244648cdea35e4f9bb2d681e9410809"
-  integrity sha512-j375ScV60dom+YkPFIfTLcOiPxkN/buHz5GobjLhixFuANaNs3C9l4GmrWqejgXWJ7BbJcFYpTEUkS1Ge8bpZQ==
 
 unified@^11.0.0:
   version "11.0.5"
@@ -6439,10 +6343,10 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-util-deprecate@~1.0.1:
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/util-deprecate/-/util-deprecate-1.0.2.tgz#450d4dc9fa70de732762fbd2d4a28981419a0ccf"
-  integrity sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==
+use-sync-external-store@^1.4.0:
+  version "1.7.0"
+  resolved "https://registry.yarnpkg.com/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz#6dcb66ef569e02f186af6b3d575f414ce746e18f"
+  integrity sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==
 
 uuid@10.0.0:
   version "10.0.0"
@@ -6537,6 +6441,11 @@ vscode-uri@^3.0.8:
   resolved "https://registry.yarnpkg.com/vscode-uri/-/vscode-uri-3.1.0.tgz#dd09ec5a66a38b5c3fffc774015713496d14e09c"
   integrity sha512-/BpdSx+yCQGnCvecbyXdxHDkuk55/G3xwnC0GqY4gmQ3j+A+g8kzzgB4Nk/SINjqn6+waqw3EgbVF2QKExkRxQ==
 
+web-worker@^1.2.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/web-worker/-/web-worker-1.5.0.tgz#71b2b0fbcc4293e8f0aa4f6b8a3ffebff733dcc5"
+  integrity sha512-RiMReJrTAiA+mBjGONMnjVDP2u3p9R1vkcGz6gDIrOMT3oGuYwX2WRMYI9ipkphSuE5XKEhydbhNEJh4NY9mlw==
+
 webpack-virtual-modules@^0.6.2:
   version "0.6.2"
   resolved "https://registry.yarnpkg.com/webpack-virtual-modules/-/webpack-virtual-modules-0.6.2.tgz#057faa9065c8acf48f24cb57ac0e77739ab9a7e8"
@@ -6577,10 +6486,10 @@ ws@^8.19.0:
   resolved "https://registry.yarnpkg.com/ws/-/ws-8.21.1.tgz#045650cd4b1207809e7547146223c3814a9af586"
   integrity sha512-+0NTnW77fFN/DjQi6k/Sq/Yvk4Sgajw7urW8V+asjXnRgDs9gyGkdb7EzgfhA4goXsRIZKE28fzIXBHEzhuiWw==
 
-xml-naming@^0.3.0:
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/xml-naming/-/xml-naming-0.3.0.tgz#46c1e18bfe2858479982dd2accf34d16e749eda2"
-  integrity sha512-ghig2TBE/H11aOVgmahA3MhimvkBr6JIYknH/Dhdk10nXwdbIqBJsbfMxpvFPG8bAw77gN29aQWvKpmVoPlvPQ==
+xml-utils@^1.0.2:
+  version "1.10.2"
+  resolved "https://registry.yarnpkg.com/xml-utils/-/xml-utils-1.10.2.tgz#436b39ccc25a663ce367ea21abb717afdea5d6b1"
+  integrity sha512-RqM+2o1RYs6T8+3DzDSoTRAUfrvaejbVHcp3+thnAtDKo8LskR+HomLajEy5UjTz24rpka7AxVBRR3g2wTUkJA==
 
 yallist@^3.0.2:
   version "3.1.1"
@@ -6612,10 +6521,15 @@ yocto-queue@^0.1.0:
   resolved "https://registry.yarnpkg.com/zod/-/zod-4.4.3.tgz#b680f172885d18bbebf21a834ea25e55a1bbf356"
   integrity sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==
 
-zstd-codec@^0.1:
-  version "0.1.5"
-  resolved "https://registry.yarnpkg.com/zstd-codec/-/zstd-codec-0.1.5.tgz#c180193e4603ef74ddf704bcc835397d30a60e42"
-  integrity sha512-v3fyjpK8S/dpY/X5WxqTK3IoCnp/ZOLxn144GZVlNUjtwAchzrVo03h+oMATFhCIiJ5KTr4V3vDQQYz4RU684g==
+zod@^4.1.12:
+  version "4.6.7"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
+  integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
+
+zstddec@^0.1.0:
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/zstddec/-/zstddec-0.1.0.tgz#7050f3f0e0c3978562d0c566b3e5a427d2bad7ec"
+  integrity sha512-w2NTI8+3l3eeltKAdK8QpiLo/flRAr2p8AGeakfMZOXBxOg9HIu4LVDxBi81sYgVhFhdJjv1OrB5ssI8uFPoLg==
 
 zustand@^5.0.12, zustand@^5.1.0:
   version "5.1.0"
