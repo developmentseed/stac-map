@@ -347,10 +347,33 @@
     pbf "^3.2.1"
     quadbin "^0.4.0"
 
-"@deck.gl/core@9.4.2", "@deck.gl/core@^9.3.1":
+"@deck.gl/core@9.4.2":
   version "9.4.2"
   resolved "https://registry.yarnpkg.com/@deck.gl/core/-/core-9.4.2.tgz#41f33e2cc01660d2a5721aa787f4d8905c57cf02"
   integrity sha512-zA7X/iqxlHqMVTVM36sO9MOGrV+/pS8yHUwm4OEZVlsnqPqQLO1GEGhhiyhl6PbGUOKWGXejdWLQURsuHQLIag==
+  dependencies:
+    "@loaders.gl/core" "^4.4.3"
+    "@loaders.gl/images" "^4.4.3"
+    "@luma.gl/core" "^9.4.2"
+    "@luma.gl/engine" "^9.4.2"
+    "@luma.gl/gpgpu" "^9.4.2"
+    "@luma.gl/shadertools" "^9.4.2"
+    "@luma.gl/webgl" "^9.4.2"
+    "@math.gl/core" "^4.1.0"
+    "@math.gl/sun" "^4.1.0"
+    "@math.gl/types" "^4.1.0"
+    "@math.gl/web-mercator" "^4.1.0"
+    "@probe.gl/env" "^4.1.1"
+    "@probe.gl/log" "^4.1.1"
+    "@probe.gl/stats" "^4.1.1"
+    "@types/offscreencanvas" "^2019.6.4"
+    gl-matrix "^3.0.0"
+    mjolnir.js "^3.1.1"
+
+"@deck.gl/core@^9.3.1":
+  version "9.4.3"
+  resolved "https://registry.yarnpkg.com/@deck.gl/core/-/core-9.4.3.tgz#40e0b9b2ff20fdf84212285eb45f461b57e2b209"
+  integrity sha512-4jkcr+7LKD7fbC+XMDg85UE/HPy44aCqy8Im4rxTh2Tyyybwa6wSbQXXV4N2BzlHrANE6qLIIGOhfffyKlhD8Q==
   dependencies:
     "@loaders.gl/core" "^4.4.3"
     "@loaders.gl/images" "^4.4.3"
@@ -1518,14 +1541,14 @@
     "@types/geojson" "^7946.0.16"
     pbf "^5.1.2"
 
-"@math.gl/core@4.1.0", "@math.gl/core@^4.1.0":
+"@math.gl/core@4.1.0":
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/@math.gl/core/-/core-4.1.0.tgz#2f4a1644c6f8fb50aacae57a02f1297f933aefbd"
   integrity sha512-FrdHBCVG3QdrworwrUSzXIaK+/9OCRLscxI2OUy6sLOHyHgBMyfnEGs99/m3KNvs+95BsnQLWklVfpKfQzfwKA==
   dependencies:
     "@math.gl/types" "4.1.0"
 
-"@math.gl/core@4.1.1":
+"@math.gl/core@4.1.1", "@math.gl/core@^4.1.0":
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/@math.gl/core/-/core-4.1.1.tgz#f1480666e0c33e3a9b5c05e38b5280ba0c3b7214"
   integrity sha512-8n6D+qHxydIfwS9+4d6vib70KfzjBjbh5XtkCu/NTF1s4tAoMz+WNNbExpcLhT56NzQbvqvKb54ud3w2+oQ+mA==
@@ -1567,12 +1590,12 @@
   resolved "https://registry.yarnpkg.com/@math.gl/sun/-/sun-4.1.0.tgz#f08f6de402169734af41cc982a5efa44c792deef"
   integrity sha512-i3q6OCBLSZ5wgZVhXg+X7gsjY/TUtuFW/2KBiq/U1ypLso3S4sEykoU/MGjxUv1xiiGtr+v8TeMbO1OBIh/HmA==
 
-"@math.gl/types@4.1.0", "@math.gl/types@^4.1.0":
+"@math.gl/types@4.1.0":
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/@math.gl/types/-/types-4.1.0.tgz#ce28c06bcfe07d21311e00aeb25de82fecf7f393"
   integrity sha512-clYZdHcmRvMzVK5fjeDkQlHUzXQSNdZ7s4xOqC3nJPgz4C/TZkUecTo9YS4PruZqtDda/ag4erndP0MIn40dGA==
 
-"@math.gl/types@4.1.1", "@math.gl/types@^4.1.1":
+"@math.gl/types@4.1.1", "@math.gl/types@^4.1.0", "@math.gl/types@^4.1.1":
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/@math.gl/types/-/types-4.1.1.tgz#2205663d15919ea9d66831bcc9551ab9f026fa96"
   integrity sha512-0hmpCha+a5KX69U642L5NxNgw1CnetfvhzMiktIX4BJpM9unesbU8v2TWvEa9GMrhuMduHWw9JoPWvjyQ4T/dQ==
