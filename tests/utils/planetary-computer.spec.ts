@@ -1,5 +1,6 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
+  fetchPlanetaryComputerToken,
   parsePlanetaryComputerContainer,
   signPlanetaryComputerHref,
 } from "../../src/utils/planetary-computer";
@@ -53,6 +54,26 @@ describe("signPlanetaryComputerHref", () => {
     );
     expect(signed).toBe(
       "https://account.blob.core.windows.net/container/key.tif?sig=xyz"
+    );
+  });
+});
+
+describe("fetchPlanetaryComputerToken", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("names the storage account and container in the error", async () => {
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(
+      new Response("not found", { status: 404 })
+    );
+    await expect(
+      fetchPlanetaryComputerToken({
+        storageAccount: "sentinel2l2a01",
+        container: "sentinel2-l2",
+      })
+    ).rejects.toThrow(
+      "storage_account=sentinel2l2a01, container=sentinel2-l2: not found"
     );
   });
 });
