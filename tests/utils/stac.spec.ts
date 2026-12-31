@@ -1,5 +1,5 @@
 import type { StacAsset, StacCatalog, StacCollection, StacItem } from "stac-ts";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { StacAssets, StacItemCollection } from "../../src/types/stac";
 import {
   conformsToFreeTextCollectionSearch,
@@ -94,6 +94,32 @@ describe("guessStacType", () => {
 });
 
 describe("fetchStacValue", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("mentions CORS when there's no response", async () => {
+    const cause = new TypeError("Failed to fetch");
+    vi.spyOn(globalThis, "fetch").mockRejectedValue(cause);
+    const href = "https://example.com/catalog.json";
+    await expect(fetchStacValue({ href })).rejects.toMatchObject({
+      message: expect.stringMatching(
+        /^GET https:\/\/example\.com\/catalog\.json: .*CORS/
+      ),
+      cause,
+    });
+  });
+
+  it("keeps the status text when the server answers with an error", async () => {
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(
+      new Response(null, { status: 404, statusText: "Not Found" })
+    );
+    const href = "https://example.com/catalog.json";
+    await expect(fetchStacValue({ href })).rejects.toThrow(
+      `GET ${href}: Not Found`
+    );
+  });
+
   it("guesses and stamps a missing type from an uploaded file", async () => {
     const uploadedFile = new File(
       [JSON.stringify({ id: "planet", extent: {}, links: [] })],

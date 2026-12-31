@@ -17,6 +17,31 @@ function buildAuthHeaders(href: string): Record<string, string> {
   return headers;
 }
 
+/**
+ * Fetches JSON, and explains what may be wrong when there's no response.
+ *
+ * Browsers don't say if a request failed because of CORS, so the message can
+ * only suggest it.
+ */
+async function fetchJson(href: string) {
+  let response: Response;
+  try {
+    response = await fetch(href, {
+      method: "GET",
+      headers: buildAuthHeaders(href),
+    });
+  } catch (error) {
+    throw new Error(
+      `GET ${href}: no response that this page can read. The server may be down, or it may not allow requests from other sites (CORS).`,
+      { cause: error }
+    );
+  }
+  if (!response.ok) {
+    throw new Error(`GET ${href}: ${response.statusText}`);
+  }
+  return response.json();
+}
+
 export async function fetchStacValue({
   href,
   uploadedFile,
@@ -25,20 +50,10 @@ export async function fetchStacValue({
   uploadedFile?: File | null;
 }) {
   if (href.startsWith("http")) {
-    return await fetch(href, {
-      method: "GET",
-      headers: buildAuthHeaders(href),
-    }).then(async (response) => {
-      if (response.ok) {
-        return response
-          .json()
-          .then((json) =>
-            makeHrefsAbsolute(applyGuessedType(json), href.toString())
-          );
-      } else {
-        throw new Error(`GET ${href}: ${response.statusText}`);
-      }
-    });
+    return makeHrefsAbsolute(
+      applyGuessedType(await fetchJson(href)),
+      href.toString()
+    );
   } else if (uploadedFile) {
     const value = applyGuessedType(
       JSON.parse(await uploadedFile.text()) as StacValue
@@ -164,14 +179,7 @@ export interface QueryablesSchema {
 export async function fetchQueryablesSchema(
   href: string
 ): Promise<QueryablesSchema> {
-  const response = await fetch(href, {
-    method: "GET",
-    headers: buildAuthHeaders(href),
-  });
-  if (!response.ok) {
-    throw new Error(`GET ${href}: ${response.statusText}`);
-  }
-  return response.json();
+  return fetchJson(href);
 }
 
 export function getThumbnailAsset(value: StacValue) {
