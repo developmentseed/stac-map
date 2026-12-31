@@ -32,7 +32,7 @@ export async function fetchPlanetaryComputerToken({
     if (response.ok) return response.json() as Promise<PlanetaryComputerToken>;
     else
       throw new Error(
-        "Could not fetch token for storage_account={storageAccount}, container={container}: " +
+        `Could not fetch token for storage_account=${storageAccount}, container=${container}: ` +
           (await response.text())
       );
   });
